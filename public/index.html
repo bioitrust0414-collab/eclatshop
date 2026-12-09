@@ -1,0 +1,1639 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ÉCLAT 艾克拉｜法式植萃全效保養・3 分鐘縮時綻光儀式</title>
+  <meta name="description" content="ÉCLAT 艾克拉以植萃與高效成分，為 28–48 歲女性規劃每日 3 分鐘保養儀式。了解三步驟產品、成分與使用指南。" />
+  <meta name="keywords" content="ÉCLAT,艾克拉,植萃保養,三步驟保養,保養精華,保養指南" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ÉCLAT 艾克拉" />
+  <meta property="og:title" content="ÉCLAT 艾克拉｜法式植萃全效保養" />
+  <meta property="og:description" content="每天 3 分鐘，以植萃與高效成分開啟簡單、從容的保養儀式。" />
+  <meta property="og:image" content="https://files.manuscdn.com/user_upload_by_module/session_file/310519663757372865/fZrLehfiJrICIqAM.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="./brand-logo.svg" type="image/svg+xml" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF8F5',
+            champagne: '#F2ECE1',
+            sage: {
+              light: '#E4ECE5',
+              DEFAULT: '#5F7161',
+              dark: '#48584A'
+            },
+            gold: {
+              light: '#DFC99B',
+              DEFAULT: '#C5A059',
+              dark: '#9C7A3C'
+            },
+            charcoal: '#2C2C2C',
+            muted: '#66635E'
+          },
+          fontFamily: {
+            editorial: ['"Playfair Display"', '"Noto Sans TC"', 'serif'],
+            sans: ['"Noto Sans TC"', 'sans-serif']
+          },
+          boxShadow: {
+            card: '0 8px 30px -6px rgba(44, 44, 44, 0.05)',
+            soft: '0 14px 40px -10px rgba(95, 113, 97, 0.14)'
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-ivory text-charcoal font-sans antialiased selection:bg-sage-light selection:text-sage-dark pb-20 md:pb-0">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-sage-dark text-ivory text-xs tracking-wider py-2.5 px-4 text-center">
+    官網首發限定｜全館滿 <span class="text-gold-light font-semibold">NT$1,500</span> 享免運費・隨箱附贈《3 分鐘法式綻光保養小卡》
+  </div>
+
+  <!-- Sticky Navigation Header (包含 #nav-cart-badge 修復空值錯誤) -->
+  <header class="sticky top-0 z-40 bg-ivory/90 backdrop-blur-md border-b border-stone-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <a href="#" class="flex items-baseline space-x-2.5">
+        <span class="font-editorial text-2xl sm:text-3xl font-semibold tracking-[0.18em] text-charcoal">ÉCLAT</span>
+        <span class="text-xs sm:text-sm tracking-[0.2em] text-sage-dark font-medium">艾克拉</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center space-x-8 text-sm text-charcoal/80">
+        <a href="#three-steps" class="hover:text-sage-dark transition-colors">三步驟單品</a>
+        <a href="#ingredients" class="hover:text-sage-dark transition-colors">11 重植萃成分</a>
+        <a href="#philosophy" class="hover:text-sage-dark transition-colors">品牌光采哲學</a>
+        <a href="#routine-guide" class="hover:text-sage-dark transition-colors">3 分鐘儀式指南</a>
+        <a href="#offers" class="hover:text-sage-dark transition-colors">首發優惠</a>
+        <a href="#faq" class="hover:text-sage-dark transition-colors">常見問題</a>
+      </nav>
+
+      <!-- Cart & Mobile Menu Actions -->
+      <div class="flex items-center space-x-3">
+        <button type="button" onclick="toggleCart(true)" class="relative inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-white hover:bg-champagne border border-stone-200 text-sm font-medium text-charcoal transition-all shadow-xs">
+          <svg class="w-4 h-4 text-sage-dark" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z" />
+          </svg>
+          <span class="hidden sm:inline">購物車</span>
+          <span id="nav-cart-badge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-sage-dark text-ivory text-[11px] font-semibold">0</span>
+        </button>
+
+        <button type="button" onclick="toggleMobileMenu()" aria-label="開啟選單" class="md:hidden p-2 rounded-xl text-charcoal hover:bg-champagne">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-ivory border-b border-stone-200 px-4 py-4 space-y-3 text-sm">
+      <a href="#three-steps" onclick="toggleMobileMenu()" class="block py-1.5 text-charcoal hover:text-sage-dark">三步驟單品解析</a>
+      <a href="#ingredients" onclick="toggleMobileMenu()" class="block py-1.5 text-charcoal hover:text-sage-dark">11 重植萃成分</a>
+      <a href="#philosophy" onclick="toggleMobileMenu()" class="block py-1.5 text-charcoal hover:text-sage-dark">品牌光采哲學</a>
+      <a href="#routine-guide" onclick="toggleMobileMenu()" class="block py-1.5 text-charcoal hover:text-sage-dark">3 分鐘儀式指南</a>
+      <a href="#offers" onclick="toggleMobileMenu()" class="block py-1.5 text-charcoal hover:text-sage-dark">首發優惠方案</a>
+      <a href="#faq" onclick="toggleMobileMenu()" class="block py-1.5 text-charcoal hover:text-sage-dark">常見問題</a>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-champagne/60 via-ivory to-ivory pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-stone-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      
+      <!-- Left Copy -->
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+        <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-white/90 border border-stone-200/80 text-xs tracking-[0.2em] text-sage-dark font-medium shadow-xs">
+          <span>ÉCLAT 艾克拉</span>
+          <span>•</span>
+          <span>法式植萃全效保養</span>
+        </div>
+
+        <h1 class="font-editorial text-3xl sm:text-5xl lg:text-[52px] font-medium text-charcoal leading-[1.22] tracking-tight">
+          歲月不是減法，<br class="hidden sm:inline" />是光采的總和。<br />
+          <span class="text-sage-dark">3 分鐘縮時全效儀式，</span><br />
+          讓 28–48 歲的妳自信發光。
+        </h1>
+
+        <p class="text-sm sm:text-base lg:text-lg text-muted leading-relaxed max-w-2xl mx-auto lg:mx-0">
+          不必在忙碌生活中與時間焦慮對抗，也不必瓶瓶罐罐層層疊擦。ÉCLAT 艾克拉將多重植物萃取與高效活性成分濃縮於三步，早晚 3 分鐘，喚醒肌膚透亮、勻淨與緊緻光采。
+        </p>
+
+        <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
+          <button type="button" onclick="addHeroSetToCart()" class="w-full sm:w-auto px-8 py-4 rounded-full bg-sage-dark hover:bg-sage text-ivory font-medium text-sm sm:text-base tracking-wider shadow-soft transition-all">
+            立即體驗｜植萃全效 3 步驟組 NT$2,180
+          </button>
+          <a href="#three-steps" class="w-full sm:w-auto px-7 py-4 rounded-full bg-white hover:bg-champagne text-charcoal border border-stone-300 text-sm font-medium tracking-wider transition-all text-center">
+            認識三瓶單品與成分 ↓
+          </a>
+        </div>
+
+        <!-- 3 Trust Badges -->
+        <div class="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs text-charcoal/85">
+          <div class="bg-white/80 rounded-2xl px-4 py-3 border border-stone-200/60 flex items-center justify-center lg:justify-start space-x-2">
+            <span class="text-gold-dark font-bold">✦</span>
+            <span>3 分鐘縮時 All in one</span>
+          </div>
+          <div class="bg-white/80 rounded-2xl px-4 py-3 border border-stone-200/60 flex items-center justify-center lg:justify-start space-x-2">
+            <span class="text-sage-dark font-bold">✦</span>
+            <span>8 重植萃 × 3 重高效複方</span>
+          </div>
+          <div class="bg-white/80 rounded-2xl px-4 py-3 border border-stone-200/60 flex items-center justify-center lg:justify-start space-x-2">
+            <span class="text-gold-dark font-bold">✦</span>
+            <span>前 7 天溫柔適應指引</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right 3-Bottle Trio Illustration -->
+      <div class="lg:col-span-5">
+        <div class="relative bg-gradient-to-br from-white via-champagne/50 to-sage-light/50 rounded-[2.5rem] p-6 sm:p-10 border border-white shadow-soft">
+          <div class="text-center mb-4">
+            <span class="text-[11px] tracking-[0.25em] text-gold-dark uppercase font-semibold">Complete 3-Step Trio</span>
+            <p class="font-editorial text-lg text-charcoal mt-0.5">潔顏 100ml ＋ 精華 100ml ＋ 修護霜 30ml</p>
+          </div>
+
+          <svg viewBox="0 0 360 250" class="w-full h-auto drop-shadow-md" role="img" aria-label="ÉCLAT 艾克拉植萃全效三步驟套組">
+            <!-- Step 01 Bottle -->
+            <g transform="translate(18, 22)">
+              <path d="M36,16 L64,16 L66,24 L36,24 Z" fill="#C5A059" />
+              <rect x="46" y="24" width="8" height="12" fill="#DFC99B" />
+              <rect x="37" y="36" width="26" height="14" rx="3" fill="#C5A059" />
+              <rect x="18" y="50" width="64" height="142" rx="15" fill="#FAF8F5" stroke="#E5DFD5" stroke-width="1.4" />
+              <rect x="25" y="75" width="50" height="95" rx="4" fill="#FFFFFF" stroke="#E5DFD5" stroke-width="0.8" />
+              <text x="50" y="93" text-anchor="middle" font-family="Playfair Display, serif" font-size="9.5" letter-spacing="1.8" fill="#2C2C2C">ÉCLAT</text>
+              <text x="50" y="114" text-anchor="middle" font-family="Playfair Display, serif" font-size="12" font-weight="600" fill="#5F7161">01</text>
+              <text x="50" y="129" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="6.8" fill="#2C2C2C">植萃潔顏乳</text>
+              <text x="50" y="156" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="6.2" fill="#66635E">100 ml</text>
+            </g>
+
+            <!-- Step 02 Hero Essence Bottle -->
+            <g transform="translate(128, 6)">
+              <rect x="37" y="10" width="30" height="26" rx="5" fill="#C5A059" />
+              <rect x="33" y="34" width="38" height="10" rx="2" fill="#5F7161" />
+              <rect x="13" y="44" width="78" height="164" rx="16" fill="#E6EDE7" stroke="#FFFFFF" stroke-width="1.6" />
+              <rect x="21" y="72" width="62" height="112" rx="5" fill="#FAF8F5" stroke="#C5A059" stroke-width="1" />
+              <text x="52" y="91" text-anchor="middle" font-family="Playfair Display, serif" font-size="11.5" letter-spacing="2" fill="#2C2C2C">ÉCLAT</text>
+              <line x1="34" y1="97" x2="70" y2="97" stroke="#C5A059" stroke-width="0.9" />
+              <text x="52" y="115" text-anchor="middle" font-family="Playfair Display, serif" font-size="14" font-weight="600" fill="#48584A">02</text>
+              <text x="52" y="131" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="7.5" font-weight="500" fill="#2C2C2C">賦活全效精華</text>
+              <text x="52" y="143" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-size="6" fill="#5F7161">Sérum Éclat</text>
+              <text x="52" y="170" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="7" font-weight="600" fill="#2C2C2C">100 ml</text>
+            </g>
+
+            <!-- Step 03 Cream Jar -->
+            <g transform="translate(242, 92)">
+              <rect x="12" y="18" width="76" height="20" rx="5" fill="#C5A059" />
+              <rect x="7" y="38" width="86" height="84" rx="15" fill="#FAF8F5" stroke="#E5DFD5" stroke-width="1.4" />
+              <rect x="15" y="51" width="70" height="58" rx="4" fill="#FFFFFF" stroke="#E5DFD5" stroke-width="0.8" />
+              <text x="50" y="66" text-anchor="middle" font-family="Playfair Display, serif" font-size="9.5" letter-spacing="1.8" fill="#2C2C2C">ÉCLAT</text>
+              <text x="50" y="81" text-anchor="middle" font-family="Playfair Display, serif" font-size="11.5" font-weight="600" fill="#5F7161">03</text>
+              <text x="50" y="94" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="6.5" fill="#2C2C2C">柔潤修護霜</text>
+              <text x="50" y="104" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="6" fill="#66635E">30 ml</text>
+            </g>
+          </svg>
+
+          <div class="mt-2 flex items-center justify-between text-xs bg-white/90 rounded-2xl px-4 py-3 border border-stone-200/70">
+            <span class="text-muted">首發組合特惠（原價 NT$3,240）</span>
+            <span class="font-editorial text-lg font-bold text-sage-dark">NT$2,180</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Dedicated 3-Product Showcase Section (三步驟單品獨立深度解析) -->
+  <section id="three-steps" class="py-16 sm:py-24 bg-ivory">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+        <span class="text-xs tracking-[0.25em] text-sage-dark uppercase font-medium">3-Step All-in-One Collection</span>
+        <h2 class="font-editorial text-2xl sm:text-4xl font-medium text-charcoal">
+          三瓶獨立精研，構築每天 3 分鐘的完整綻光儀式。
+        </h2>
+        <p class="text-sm sm:text-base text-muted">
+          每一瓶皆針對潔淨、賦活與鎖水階段精準調配活性比例與植物精萃，既能單獨融入日常保養，更能三步協同發揮完整光采。
+        </p>
+      </div>
+
+      <div class="space-y-12 sm:space-y-16">
+        
+        <!-- PRODUCT 01: 植萃淨透全效潔顏乳 100ml -->
+        <article class="bg-white rounded-[2rem] p-7 sm:p-10 lg:p-12 shadow-card border border-stone-200/70 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <!-- Left Visual / Bottle Card -->
+          <div class="lg:col-span-5 bg-gradient-to-br from-champagne/70 via-ivory to-sage-light/30 rounded-3xl p-6 sm:p-8 border border-stone-200/50 flex flex-col items-center justify-center text-center">
+            <span class="px-3.5 py-1 rounded-full bg-white text-sage-dark text-xs font-semibold tracking-widest shadow-xs mb-4">
+              STEP 01｜溫和淨膚喚光
+            </span>
+            <svg viewBox="0 0 180 230" class="w-36 sm:w-44 h-auto drop-shadow-sm" role="img" aria-label="Step 01 植萃淨透全效潔顏乳 100ml">
+              <path d="M74,24 L106,24 L108,33 L74,33 Z" fill="#C5A059" />
+              <rect x="85" y="33" width="10" height="14" fill="#DFC99B" />
+              <rect x="75" y="47" width="30" height="16" rx="3" fill="#C5A059" />
+              <rect x="52" y="63" width="76" height="152" rx="18" fill="#FAF8F5" stroke="#E5DFD5" stroke-width="1.5" />
+              <rect x="60" y="92" width="60" height="104" rx="5" fill="#FFFFFF" stroke="#E5DFD5" stroke-width="0.9" />
+              <text x="90" y="112" text-anchor="middle" font-family="Playfair Display, serif" font-size="11" letter-spacing="2" fill="#2C2C2C">ÉCLAT</text>
+              <line x1="74" y1="119" x2="106" y2="119" stroke="#C5A059" stroke-width="0.8" />
+              <text x="90" y="137" text-anchor="middle" font-family="Playfair Display, serif" font-size="14" font-weight="600" fill="#5F7161">01</text>
+              <text x="90" y="153" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="7.8" fill="#2C2C2C">植萃淨透全效潔顏乳</text>
+              <text x="90" y="165" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-size="6.5" fill="#66635E">Douceur Nettoyante</text>
+              <text x="90" y="186" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="7" letter-spacing="1" fill="#66635E">100 ml</text>
+            </svg>
+            <div class="mt-3 text-xs text-muted">無皂鹼微米泡沫質地・早晚適用</div>
+          </div>
+
+          <!-- Right Detailed Info & Ingredients -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p class="font-editorial italic text-sm text-sage-dark">Douceur Nettoyante Éclat</p>
+                <h3 class="font-editorial text-2xl sm:text-3xl font-semibold text-charcoal mt-0.5">
+                  植萃淨透全效潔顏乳 <span class="text-base font-sans font-normal text-muted">/ 100ml</span>
+                </h3>
+              </div>
+              <div class="text-right">
+                <span class="font-editorial text-2xl font-semibold text-charcoal">NT$480</span>
+                <span class="block text-xs text-muted line-through">原價 NT$580</span>
+              </div>
+            </div>
+
+            <p class="text-sm sm:text-base text-charcoal/85 leading-relaxed">
+              開啟光采的第一步。採用親膚溫和潔淨配方，加水輕搓即可轉化為雲朵般細緻綿密的泡沫，溫和帶走整日累積的灰塵、多餘油脂與老廢角質；洗後在肌膚表層留下一層透氣水潤膜，潔淨不緊繃，替後續精華打開高效吸收通道。
+            </p>
+
+            <!-- Key Ingredients Box for Step 01 -->
+            <div class="bg-ivory rounded-2xl p-5 border border-stone-200/70 space-y-3">
+              <div class="text-xs font-semibold tracking-wider text-sage-dark uppercase flex items-center justify-between">
+                <span>Step 01 專屬淨膚植萃配方（4 重草本調理）</span>
+                <span class="text-[11px] font-normal text-muted">洗淨同時淨化安撫</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
+                <div class="bg-white p-3 rounded-xl border border-stone-200/50">
+                  <strong class="text-charcoal block mb-0.5">01. 金盞花 & 02. 洋甘菊萃取</strong>
+                  <span class="text-muted">洗臉同時溫和安撫乾燥不適，維持洗後肌膚柔嫩穩定、不乾澀緊繃。</span>
+                </div>
+                <div class="bg-white p-3 rounded-xl border border-stone-200/50">
+                  <strong class="text-charcoal block mb-0.5">03. 綠茶 & 04. 金縷梅萃取</strong>
+                  <span class="text-muted">調理 T 字與臉部多餘油脂、細緻毛孔，展現清新透亮膚觸。</span>
+                </div>
+                <div class="bg-white p-3 rounded-xl border border-stone-200/50 sm:col-span-2">
+                  <strong class="text-charcoal block mb-0.5">無皂鹼溫和潔淨基底</strong>
+                  <span class="text-muted">貼近健康肌膚弱酸性環境，洗去暗沉油脂卻不帶走原生水分，替後續精華打開吸收通道。</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <button type="button" onclick="addToCart('cleanser-100', '植萃淨透全效潔顏乳 100ml', 480, 'Douceur Nettoyante Éclat 100ml')" class="px-6 py-3 rounded-full bg-white hover:bg-champagne text-charcoal border border-charcoal/80 text-sm font-medium transition-all">
+                + 單瓶加入購物車 (NT$480)
+              </button>
+              <a href="#offers" class="text-xs sm:text-sm text-sage-dark hover:underline font-medium px-2">
+                或選購全效 3 步驟組更划算 →
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 02: 植萃賦活全效精華 100ml (Hero Product) -->
+        <article class="relative bg-gradient-to-br from-sage-light/40 via-white to-champagne/30 rounded-[2rem] p-7 sm:p-10 lg:p-12 shadow-soft border-2 border-sage/50 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <div class="absolute -top-3.5 left-6 sm:left-10 px-4 py-1 rounded-full bg-sage-dark text-ivory text-xs font-medium tracking-widest shadow-sm">
+            ★ 核心發光精華｜市售 3.3 倍 100ml 奢華大容量
+          </div>
+
+          <!-- Left Visual / Bottle Card -->
+          <div class="lg:col-span-5 bg-white/90 rounded-3xl p-6 sm:p-8 border border-sage/20 flex flex-col items-center justify-center text-center mt-2 lg:mt-0">
+            <span class="px-3.5 py-1 rounded-full bg-sage-dark text-ivory text-xs font-semibold tracking-widest shadow-xs mb-4">
+              STEP 02｜亮白緊緻賦活
+            </span>
+            <svg viewBox="0 0 180 245" class="w-40 sm:w-48 h-auto drop-shadow-md" role="img" aria-label="Step 02 植萃賦活全效精華 100ml">
+              <rect x="73" y="14" width="34" height="30" rx="6" fill="#C5A059" />
+              <rect x="69" y="42" width="42" height="11" rx="2" fill="#5F7161" />
+              <rect x="46" y="53" width="88" height="176" rx="18" fill="#E6EDE7" stroke="#FFFFFF" stroke-width="1.8" />
+              <rect x="55" y="84" width="70" height="122" rx="5" fill="#FAF8F5" stroke="#C5A059" stroke-width="1" />
+              <text x="90" y="105" text-anchor="middle" font-family="Playfair Display, serif" font-size="13" letter-spacing="2.2" fill="#2C2C2C">ÉCLAT</text>
+              <line x1="70" y1="112" x2="110" y2="112" stroke="#C5A059" stroke-width="1" />
+              <text x="90" y="131" text-anchor="middle" font-family="Playfair Display, serif" font-size="16" font-weight="600" fill="#4A5D4E">02</text>
+              <text x="90" y="148" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="8.2" font-weight="500" fill="#2C2C2C">植萃賦活全效精華</text>
+              <text x="90" y="160" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-size="6.5" fill="#5F7161">Sérum Éclat Botanique</text>
+              <rect x="68" y="170" width="44" height="12" rx="6" fill="#E8EDE8" />
+              <text x="90" y="178.5" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="5.8" font-weight="500" fill="#4A5D4E">亮白 × 緊緻 × 植萃</text>
+              <text x="90" y="198" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="7.5" font-weight="600" letter-spacing="1" fill="#2C2C2C">100 ml</text>
+            </svg>
+            <div class="mt-3 text-xs text-sage-dark font-medium">清透水感精華質地・秒滲透不黏膩</div>
+          </div>
+
+          <!-- Right Detailed Info & Ingredients -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p class="font-editorial italic text-sm text-sage-dark">Sérum Éclat Botanique</p>
+                <h3 class="font-editorial text-2xl sm:text-3xl font-semibold text-charcoal mt-0.5">
+                  植萃賦活全效精華 <span class="text-base font-sans font-bold text-sage-dark">/ 100ml 大容量</span>
+                </h3>
+              </div>
+              <div class="text-right">
+                <span class="font-editorial text-2xl sm:text-3xl font-semibold text-sage-dark">NT$1,280</span>
+                <span class="block text-xs text-muted line-through">原價 NT$1,580</span>
+              </div>
+            </div>
+
+            <p class="text-sm sm:text-base text-charcoal/85 leading-relaxed">
+              整套保養的「發光心臟」。一般機能精華僅 30ml，我們直接給足 <strong class="text-sage-dark font-semibold">100ml 奢華大容量</strong>，讓 28–48 歲女性早晚豪邁塗抹全臉、頸部，甚至每週搭配化妝棉濕敷兩頰也不心疼。水感輕盈質地一抹瞬吸，同步改善蠟黃暗沉與初老細紋。
+            </p>
+
+            <!-- Key Ingredients Box for Step 02 -->
+            <div class="bg-white/90 rounded-2xl p-5 border border-sage/25 space-y-3">
+              <div class="text-xs font-semibold tracking-wider text-sage-dark uppercase flex items-center justify-between">
+                <span>Step 02 專屬亮白緊緻核心（4 重高機能主力）</span>
+                <span class="text-[11px] font-normal text-gold-dark">高濃度提亮與彈力賦活</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
+                <div class="bg-ivory p-3 rounded-xl border border-stone-200/60">
+                  <strong class="text-charcoal block mb-0.5">05. 傳明酸</strong>
+                  <span class="text-muted">衛福部公告核准使用之亮白成分，精準改善蠟黃暗沉與膚色不均。</span>
+                </div>
+                <div class="bg-ivory p-3 rounded-xl border border-stone-200/60">
+                  <strong class="text-charcoal block mb-0.5">06. 維生素 C 糖苷</strong>
+                  <span class="text-muted">高穩定溫和亮白衍生物，抵禦環境暗沉壓力、提亮素顏光澤。</span>
+                </div>
+                <div class="bg-ivory p-3 rounded-xl border border-stone-200/60">
+                  <strong class="text-charcoal block mb-0.5">07. 維生素 A 醇（Retinol）</strong>
+                  <span class="text-muted">調理角質更新代謝與肌膚紋理，協助撫平眼周與微笑細紋。</span>
+                </div>
+                <div class="bg-ivory p-3 rounded-xl border border-stone-200/60">
+                  <strong class="text-charcoal block mb-0.5">08. 膠原蛋白（Collagen）</strong>
+                  <span class="text-muted">為初老乾燥肌注入飽滿彈力支撐，維持緊實水潤光澤。</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <button type="button" onclick="addToCart('essence-100', '植萃賦活全效精華 100ml', 1280, 'Sérum Éclat Botanique 100ml')" class="px-6 py-3 rounded-full bg-sage-dark hover:bg-sage text-ivory text-sm font-medium shadow-sm transition-all">
+                + 單瓶加入購物車 (NT$1,280)
+              </button>
+              <button type="button" onclick="addHeroSetToCart()" class="px-5 py-3 rounded-full bg-champagne hover:bg-gold-light/50 text-charcoal text-sm font-medium transition-all">
+                直接帶走完整 3 步驟組 (NT$2,180)
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 03: 植萃全效柔潤修護霜 30ml -->
+        <article class="bg-white rounded-[2rem] p-7 sm:p-10 lg:p-12 shadow-card border border-stone-200/70 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <!-- Left Visual / Bottle Card -->
+          <div class="lg:col-span-5 bg-gradient-to-br from-champagne/70 via-ivory to-champagne/40 rounded-3xl p-6 sm:p-8 border border-stone-200/50 flex flex-col items-center justify-center text-center">
+            <span class="px-3.5 py-1 rounded-full bg-white text-gold-dark text-xs font-semibold tracking-widest shadow-xs mb-4">
+              STEP 03｜封存柔光修護
+            </span>
+            <svg viewBox="0 0 180 185" class="w-40 sm:w-48 h-auto drop-shadow-sm my-2" role="img" aria-label="Step 03 植萃全效柔潤修護霜 30ml">
+              <rect x="44" y="34" width="92" height="24" rx="6" fill="#C5A059" />
+              <rect x="38" y="58" width="104" height="104" rx="18" fill="#FAF8F5" stroke="#E5DFD5" stroke-width="1.5" />
+              <rect x="48" y="74" width="84" height="72" rx="5" fill="#FFFFFF" stroke="#E5DFD5" stroke-width="0.9" />
+              <text x="90" y="92" text-anchor="middle" font-family="Playfair Display, serif" font-size="11.5" letter-spacing="2" fill="#2C2C2C">ÉCLAT</text>
+              <text x="90" y="109" text-anchor="middle" font-family="Playfair Display, serif" font-size="13.5" font-weight="600" fill="#5F7161">03</text>
+              <text x="90" y="124" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="7.8" fill="#2C2C2C">植萃全效柔潤修護霜</text>
+              <text x="90" y="137" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="6.8" letter-spacing="1" fill="#66635E">30 ml</text>
+            </svg>
+            <div class="mt-3 text-xs text-muted">提供「水感凝霜」與「絲絨乳霜」雙質地</div>
+          </div>
+
+          <!-- Right Detailed Info & Ingredients -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p class="font-editorial italic text-sm text-sage-dark">Crème Éclat Essentielle</p>
+                <h3 class="font-editorial text-2xl sm:text-3xl font-semibold text-charcoal mt-0.5">
+                  植萃全效柔潤修護霜 <span class="text-base font-sans font-normal text-muted">/ 30ml</span>
+                </h3>
+              </div>
+              <div class="text-right">
+                <span class="font-editorial text-2xl font-semibold text-charcoal">NT$980</span>
+                <span class="block text-xs text-muted line-through">原價 NT$1,180</span>
+              </div>
+            </div>
+
+            <p class="text-sm sm:text-base text-charcoal/85 leading-relaxed">
+              為保養儀式畫下完美句點。在肌表形成隱形鎖水保護膜，將前兩步驟的亮白與緊緻精華完整封存於肌底，舒緩冷氣房與換季引起的乾燥粗糙，讓肌膚整日維持飽滿彈潤的柔焦光澤。
+            </p>
+
+            <!-- Interactive Texture Preview Toggle -->
+            <div class="bg-ivory p-2 rounded-2xl border border-stone-200/80">
+              <div class="grid grid-cols-2 gap-1.5">
+                <button type="button" id="btn-texture-gel" onclick="switchStep3Texture('gel')" class="py-2 px-3 rounded-xl text-xs font-medium transition-all bg-sage-dark text-ivory shadow-sm">
+                  水感凝霜版（混合/油肌/春夏）
+                </button>
+                <button type="button" id="btn-texture-cream" onclick="switchStep3Texture('cream')" class="py-2 px-3 rounded-xl text-xs font-medium transition-all text-muted hover:text-charcoal">
+                  絲絨乳霜版（乾肌/熟齡/秋冬）
+                </button>
+              </div>
+              <p id="texture-preview-desc" class="text-xs sm:text-sm text-charcoal/85 p-3 leading-relaxed">
+                <strong class="text-sage-dark">適合混合肌 / 油性肌 / 春夏季節：</strong>輕盈水凝質地，一抹化水不黏膩，妝前使用服貼不起屑，清爽封存水潤光澤。
+              </p>
+            </div>
+
+            <!-- Key Ingredients Box for Step 03 -->
+            <div class="bg-ivory rounded-2xl p-5 border border-stone-200/70 space-y-3">
+              <div class="text-xs font-semibold tracking-wider text-sage-dark uppercase flex items-center justify-between">
+                <span>Step 03 專屬鎖水賦活精萃（3 重珍萃封存）</span>
+                <span class="text-[11px] font-normal text-muted">熟齡調理與長效保濕</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
+                <div class="bg-white p-3 rounded-xl border border-stone-200/50">
+                  <strong class="text-charcoal block mb-0.5">09. 聖潔莓植萃</strong>
+                  <span class="text-muted">專為熟齡女性設計的賦活精萃，調理疲憊膚況、維持肌膚彈性與光采。</span>
+                </div>
+                <div class="bg-white p-3 rounded-xl border border-stone-200/50">
+                  <strong class="text-charcoal block mb-0.5">10. 尤加利植萃</strong>
+                  <span class="text-muted">調理肌膚油水平衡，帶來清新草本舒緩感，使鎖水薄膜輕盈不悶厚。</span>
+                </div>
+                <div class="bg-white p-3 rounded-xl border border-stone-200/50 sm:col-span-2">
+                  <strong class="text-charcoal block mb-0.5">11. 海椰子萃取</strong>
+                  <span class="text-muted">珍稀植物保濕精萃，在肌表形成柔潤鎖水網，留住水分、防止乾燥粗糙。</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <button type="button" onclick="addSingleCreamToCart()" class="px-6 py-3 rounded-full bg-white hover:bg-champagne text-charcoal border border-charcoal/80 text-sm font-medium transition-all">
+                + 單瓶加入購物車 (NT$980)
+              </button>
+              <a href="#offers" class="text-xs sm:text-sm text-sage-dark hover:underline font-medium px-2">
+                合購 3 步驟組現省 NT$1,060 →
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Complete 11-Ingredient Transparency Matrix (全系列 11 重成分深度解析與互動篩選) -->
+  <section id="ingredients" class="py-16 sm:py-24 bg-champagne/55 border-y border-stone-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-10">
+        <span class="text-xs tracking-[0.25em] text-gold-dark uppercase font-medium">Full Ingredient Transparency</span>
+        <h2 class="font-editorial text-2xl sm:text-4xl font-medium text-charcoal leading-snug">
+          全系列 11 重專利植萃與科研配方解析
+        </h2>
+        <p class="text-sm sm:text-base text-muted">
+          我們相信透明是最好的信任。點擊下方功效分類，逐一檢視 ÉCLAT 艾克拉嚴選的 11 種核心成分如何協同作用，讓肌膚在溫和舒緩中綻放光采。
+        </p>
+      </div>
+
+      <!-- Interactive Ingredient Category Filter Buttons -->
+      <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10">
+        <button type="button" onclick="filterIngredients('all')" id="ing-filter-all" class="ing-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-sage-dark text-ivory shadow-sm">
+          全部 11 重核心成分
+        </button>
+        <button type="button" onclick="filterIngredients('brightening')" id="ing-filter-brightening" class="ing-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-charcoal border border-stone-200 hover:bg-champagne">
+          ✨ 亮白勻淨複方（改善暗沉）
+        </button>
+        <button type="button" onclick="filterIngredients('firming')" id="ing-filter-firming" class="ing-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-charcoal border border-stone-200 hover:bg-champagne">
+          ⏳ 緊緻撫紋複方（彈潤抗初老）
+        </button>
+        <button type="button" onclick="filterIngredients('soothing')" id="ing-filter-soothing" class="ing-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-charcoal border border-stone-200 hover:bg-champagne">
+          🌿 植萃舒緩平衡（保濕穩定）
+        </button>
+      </div>
+
+      <!-- 11 Ingredients Grid -->
+      <div id="ingredients-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        
+        <!-- 1. 傳明酸 -->
+        <div class="ing-card bg-white rounded-2xl p-6 shadow-card border border-stone-200/70 transition-all" data-category="brightening">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-gold/15 text-gold-dark">亮白勻淨</span>
+            <span class="text-[11px] text-muted font-editorial">Tranexamic Acid</span>
+          </div>
+          <h3 class="font-editorial text-lg font-semibold text-charcoal mb-2">01. 傳明酸</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            衛福部公告核准使用之亮白成分，協助改善肌膚蠟黃暗沉與膚色不均，讓素顏肌膚呈現清澈透亮的健康光澤。
+          </p>
+        </div>
+
+        <!-- 2. 維生素 C 糖苷 -->
+        <div class="ing-card bg-white rounded-2xl p-6 shadow-card border border-stone-200/70 transition-all" data-category="brightening">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-gold/15 text-gold-dark">亮白勻淨</span>
+            <span class="text-[11px] text-muted font-editorial">Ascorbyl Glucoside</span>
+          </div>
+          <h3 class="font-editorial text-lg font-semibold text-charcoal mb-2">02. 維生素 C 糖苷</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            高穩定性、溫和不易刺激的維生素 C 衍生物，幫助抵禦日常環境暗沉壓力、提亮膚色並使肌膚白皙柔嫩。
+          </p>
+        </div>
+
+        <!-- 3. 維生素 A 醇 -->
+        <div class="ing-card bg-white rounded-2xl p-6 shadow-card border border-stone-200/70 transition-all" data-category="firming">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-sage-light text-sage-dark">緊緻撫紋</span>
+            <span class="text-[11px] text-muted font-editorial">Retinol</span>
+          </div>
+          <h3 class="font-editorial text-lg font-semibold text-charcoal mb-2">03. 維生素 A 醇</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            經典抗初老明星成分，協助老廢角質更新、調理肌膚紋理，撫平細紋並提升肌膚緊實度與細緻度。
+          </p>
+        </div>
+
+        <!-- 4. 膠原蛋白 -->
+        <div class="ing-card bg-white rounded-2xl p-6 shadow-card border border-stone-200/70 transition-all" data-category="firming">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-sage-light text-sage-dark">緊緻撫紋</span>
+            <span class="text-[11px] text-muted font-editorial">Collagen</span>
+          </div>
+          <h3 class="font-editorial text-lg font-semibold text-charcoal mb-2">04. 膠原蛋白</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            為 28–48 歲初老乾燥肌補充豐沛水潤支撐，防止肌膚粗糙乾癟，增進肌膚彈性與飽滿水嫩觸感。
+          </p>
+        </div>
+
+        <!-- 5. 聖潔莓 -->
+        <div class="ing-card bg-white rounded-2xl p-6 shadow-card border border-stone-200/70 transition-all" data-category="firming">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-sage-light text-sage-dark">緊緻撫紋</span>
+            <span class="text-[11px] text-muted font-editorial">Vitex Agnus-Castus</span>
+          </div>
+          <h3 class="font-editorial text-lg font-semibold text-charcoal mb-2">05. 聖潔莓植萃</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            專為熟齡女性設計的植物賦活精萃，協助活化調理疲憊肌膚狀態，維持肌膚彈性與自然健康光采。
+          </p>
+        </div>
+
+        <!-- 6. 金盞花 -->
+        <div class="ing-card bg-white rounded-2xl p-6 shadow-card border border-stone-200/70 transition-all" data-category="soothing">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-champagne text-charcoal">植萃舒緩</span>
+            <span class="text-[11px] text-muted font-editorial">Calendula Officinalis</span>
+          </div>
+          <h3 class="font-editorial text-lg font-semibold text-charcoal mb-2">06. 金盞花萃取</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            法式草本經典舒緩成分，溫和安撫換季或乾燥引起的不適感，幫助穩定膚況並提升肌膚對環境的防護力。
+          </p>
+        </div>
+
+        <!-- 7. 洋甘菊 -->
+        <div class="ing-card bg-white rounded-2xl p-6 shadow-card border border-stone-200/70 transition-all" data-category="soothing">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-champagne text-charcoal">植萃舒緩</span>
+            <span class="text-[11px] text-muted font-editorial">Chamomilla Recutita</span>
+          </div>
+          <h3 class="font-editorial text-lg font-semibold text-charcoal mb-2">07. 洋甘菊萃取</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            富含溫和植物舒緩因子，潤澤修護乾燥肌膚，舒緩外在環境帶來的不適，讓高效成分也能溫柔發揮。
+          </p>
+        </div>
+
+        <!-- 8. 綠茶 -->
+        <div class="ing-card bg-white rounded-2xl p-6 shadow-card border border-stone-200/70 transition-all" data-category="soothing">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-champagne text-charcoal">植萃舒緩</span>
+            <span class="text-[11px] text-muted font-editorial">Camellia Sinensis</span>
+          </div>
+          <h3 class="font-editorial text-lg font-semibold text-charcoal mb-2">08. 綠茶萃取</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            蘊含豐富茶多酚植萃能量，協助調理肌膚油水平衡、舒緩疲憊肌，為日間肌膚提供清新防護力。
+          </p>
+        </div>
+
+        <!-- 9. 金縷梅 -->
+        <div class="ing-card bg-white rounded-2xl p-6 shadow-card border border-stone-200/70 transition-all" data-category="soothing">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-champagne text-charcoal">植萃舒緩</span>
+            <span class="text-[11px] text-muted font-editorial">Hamamelis Virginiana</span>
+          </div>
+          <h3 class="font-editorial text-lg font-semibold text-charcoal mb-2">09. 金縷梅萃取</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            溫和緊緻毛孔並調理 T 字部位多餘油脂，適合台灣濕熱氣候，讓混合肌與外油內乾膚質維持清爽平衡。
+          </p>
+        </div>
+
+        <!-- 10. 尤加利 -->
+        <div class="ing-card bg-white rounded-2xl p-6 shadow-card border border-stone-200/70 transition-all" data-category="soothing">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-champagne text-charcoal">植萃舒緩</span>
+            <span class="text-[11px] text-muted font-editorial">Eucalyptus Globulus</span>
+          </div>
+          <h3 class="font-editorial text-lg font-semibold text-charcoal mb-2">10. 尤加利植萃</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            帶來純淨草本清新氣息，協助淨化毛孔髒污並維持肌膚潔淨舒爽，讓每次保養都像一場法式森林深呼吸。
+          </p>
+        </div>
+
+        <!-- 11. 海椰子 -->
+        <div class="ing-card bg-white rounded-2xl p-6 shadow-card border border-stone-200/70 transition-all" data-category="soothing">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-champagne text-charcoal">植萃保濕</span>
+            <span class="text-[11px] text-muted font-editorial">Lodoicea Maldivica</span>
+          </div>
+          <h3 class="font-editorial text-lg font-semibold text-charcoal mb-2">11. 海椰子萃取</h3>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed">
+            珍稀植物保濕精萃，能在肌表形成柔潤鎖水網，協助留住水分、改善乾燥粗糙，使肌膚全天候柔嫩清新。
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Pain Points Resonance Section (28–48 歲生活切片) -->
+  <section class="py-16 sm:py-24 bg-ivory">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-12 sm:mb-16">
+        <span class="text-xs tracking-[0.25em] text-gold-dark uppercase font-medium">Daily Reflections</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl lg:text-4xl font-medium text-charcoal leading-snug">
+          白天扛起角色與責任，夜晚只想把時間留給自己——<br class="hidden sm:inline" />卻總在鏡子前看見疲憊？
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+        <!-- Card 1 -->
+        <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-stone-200/60 hover:border-sage/40 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-champagne flex items-center justify-center text-gold-dark mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+            </svg>
+          </div>
+          <h3 class="font-editorial text-xl font-medium text-charcoal mb-3">
+            熬夜與壓力讓膚色顯得蠟黃暗沉
+          </h3>
+          <p class="text-sm sm:text-base text-muted leading-relaxed">
+            工時長、作息不固定、冷氣房久待，明明沒有特別熬到很晚，臉色卻總少了那道透亮光澤，素顏時容易顯得氣色疲憊。
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-stone-200/60 hover:border-sage/40 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-sage-light flex items-center justify-center text-sage-dark mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" />
+            </svg>
+          </div>
+          <h3 class="font-editorial text-xl font-medium text-charcoal mb-3">
+            初老細紋悄悄現身，卻不想靠焦慮撐起保養
+          </h3>
+          <p class="text-sm sm:text-base text-muted leading-relaxed">
+            眼周、嘴角與兩頰開始在意細紋與彈力流失，但妳要的是從容優雅的狀態，不是每天被「抗老恐懼」追著跑。
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-stone-200/60 hover:border-sage/40 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-champagne flex items-center justify-center text-gold-dark mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="font-editorial text-xl font-medium text-charcoal mb-3">
+            想要有效成分，又怕步驟太繁瑣或太刺激
+          </h3>
+          <p class="text-sm sm:text-base text-muted leading-relaxed">
+            買了一堆瓶瓶罐罐卻常常懶得擦完，或是擔心成分太強、膚況不穩反而乾燥不適，需要剛剛好的溫和與效率。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Brand Philosophy Section (正面光采哲學) -->
+  <section id="philosophy" class="py-16 sm:py-24 bg-champagne/65 border-y border-stone-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-10">
+        <div class="inline-block px-4 py-1 rounded-full bg-white/80 text-xs tracking-[0.25em] text-sage-dark uppercase">
+          La Philosophie d’Éclat
+        </div>
+
+        <h2 class="font-editorial text-2xl sm:text-4xl font-medium text-charcoal leading-relaxed">
+          不與時間對抗，<br class="sm:hidden" />而是讓每個階段的妳，都綻放剛好的光采。
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <!-- Botanical Radiance Emblem SVG -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="bg-white/90 rounded-[2rem] p-6 sm:p-8 border border-white shadow-card w-full max-w-sm">
+            <svg viewBox="0 0 240 240" class="w-full h-auto" role="img" aria-label="ÉCLAT 艾克拉法式植萃綻光徽章插圖">
+              <circle cx="120" cy="120" r="98" fill="#FAF8F5" stroke="#C5A059" stroke-width="1" stroke-dasharray="4 4" />
+              <circle cx="120" cy="120" r="78" fill="#E4ECE5" opacity="0.55" />
+              <!-- Sun & Botanical Leaves -->
+              <circle cx="120" cy="96" r="22" fill="#DFC99B" opacity="0.8" />
+              <circle cx="120" cy="96" r="14" fill="#C5A059" />
+              <path d="M120,124 C102,138 96,162 120,182 C144,162 138,138 120,124 Z" fill="#5F7161" opacity="0.85" />
+              <path d="M92,152 C74,142 64,154 76,170 C88,182 104,174 92,152 Z" fill="#5F7161" opacity="0.65" />
+              <path d="M148,152 C166,142 176,154 164,170 C152,182 136,174 148,152 Z" fill="#5F7161" opacity="0.65" />
+              <text x="120" y="205" text-anchor="middle" font-family="Playfair Display, serif" font-size="11" letter-spacing="3" fill="#2C2C2C">ÉCLAT RADIANCE</text>
+            </svg>
+            <p class="text-center text-xs text-muted mt-3">以植物萃取為核心・從容綻放自信光采</p>
+          </div>
+        </div>
+
+        <!-- Philosophy Narrative -->
+        <div class="lg:col-span-7 bg-ivory/90 rounded-[2rem] p-8 sm:p-11 shadow-card border border-white space-y-5 text-base sm:text-lg text-charcoal/85 leading-loose font-light">
+          <p>
+            在法文中，<strong class="font-editorial font-semibold text-sage-dark text-xl">Éclat</strong> 代表由內而外散發的<span class="underline decoration-gold/60 decoration-2 underline-offset-4">「光采與風采」</span>。
+          </p>
+          <p>
+            <strong class="font-medium text-charcoal">ÉCLAT 艾克拉</strong>相信，28 到 48 歲的女性擁有最迷人的歷練與氣場。保養不該是一場焦慮的戰役，而是一段每天只需 3 分鐘、溫柔卻精準的自我照顧。
+          </p>
+          <p>
+            我們以植物萃取為核心，結合高效成分與簡化流程，讓每一次洗臉與塗抹，都成為替肌膚充電的愉悅時刻。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Interactive Routine & 7-Day Adaptation Guide (早晚 3 分鐘流程 ＋ 前 7 天適應期) -->
+  <section id="routine-guide" class="py-16 sm:py-24 bg-ivory">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-10">
+        <span class="text-xs tracking-[0.25em] text-sage-dark uppercase font-medium">Daily Ritual & Adaptation Guide</span>
+        <h2 class="font-editorial text-2xl sm:text-4xl font-medium text-charcoal">
+          照著做就對了：新手也能安心上手的日常節奏。
+        </h2>
+        <p class="text-sm sm:text-base text-muted">
+          切換下方頁籤，查看早晚 3 分鐘用法與初次使用的 7 天肌膚適應指引。
+        </p>
+      </div>
+
+      <!-- Interactive Tabs -->
+      <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-8">
+        <button type="button" onclick="switchRoutineTab('morning')" id="tab-morning" class="routine-tab px-5 py-3 rounded-full text-sm font-medium transition-all bg-sage-dark text-ivory shadow-sm">
+          ☀️ 晨間喚光（2 分鐘）
+        </button>
+        <button type="button" onclick="switchRoutineTab('night')" id="tab-night" class="routine-tab px-5 py-3 rounded-full text-sm font-medium transition-all bg-white text-charcoal border border-stone-200 hover:bg-champagne">
+          🌙 夜間修護（3 分鐘）
+        </button>
+        <button type="button" onclick="switchRoutineTab('adapt')" id="tab-adapt" class="routine-tab px-5 py-3 rounded-full text-sm font-medium transition-all bg-white text-charcoal border border-stone-200 hover:bg-champagne">
+          🌿 前 7 天溫柔適應期
+        </button>
+      </div>
+
+      <!-- Tab Content Panels -->
+      <div class="bg-white rounded-[2rem] p-7 sm:p-11 shadow-soft border border-stone-200/70">
+        
+        <!-- Panel 1: Morning -->
+        <div id="panel-morning" class="routine-panel space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-stone-100">
+            <div>
+              <h3 class="font-editorial text-xl sm:text-2xl font-medium text-charcoal">晨間喚光儀式（約 2 分鐘｜啟動整日透亮防護）</h3>
+              <p class="text-sm text-muted mt-1">保留肌膚原生水潤膜，讓白天底妝更加服貼透亮。</p>
+            </div>
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-champagne text-gold-dark text-xs font-medium self-start">
+              出門前快速提亮
+            </span>
+          </div>
+
+          <!-- Morning Visual Flow Illustration -->
+          <div class="bg-champagne/40 rounded-2xl p-4 border border-stone-200/60">
+            <svg viewBox="0 0 600 90" class="w-full h-auto" role="img" aria-label="晨間喚光三步驟流程插圖">
+              <circle cx="90" cy="45" r="28" fill="#FFFFFF" stroke="#5F7161" stroke-width="1.5" />
+              <text x="90" y="42" text-anchor="middle" font-size="11" font-weight="600" fill="#5F7161">01</text>
+              <text x="90" y="56" text-anchor="middle" font-size="9.5" fill="#2C2C2C">泡沫淨膚</text>
+              <line x1="126" y1="45" x2="264" y2="45" stroke="#C5A059" stroke-width="1.5" stroke-dasharray="4 4" />
+              <polygon points="264,41 272,45 264,49" fill="#C5A059" />
+
+              <circle cx="300" cy="45" r="28" fill="#FFFFFF" stroke="#5F7161" stroke-width="1.5" />
+              <text x="300" y="42" text-anchor="middle" font-size="11" font-weight="600" fill="#5F7161">02</text>
+              <text x="300" y="56" text-anchor="middle" font-size="9.5" fill="#2C2C2C">精華提亮</text>
+              <line x1="336" y1="45" x2="474" y2="45" stroke="#C5A059" stroke-width="1.5" stroke-dasharray="4 4" />
+              <polygon points="474,41 482,45 474,49" fill="#C5A059" />
+
+              <circle cx="510" cy="45" r="28" fill="#FFFFFF" stroke="#C5A059" stroke-width="1.5" />
+              <text x="510" y="42" text-anchor="middle" font-size="11" font-weight="600" fill="#9C7A3C">03</text>
+              <text x="510" y="56" text-anchor="middle" font-size="9.5" fill="#2C2C2C">鎖水＋防曬</text>
+            </svg>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="p-5 rounded-2xl bg-ivory border border-stone-200/60">
+              <div class="text-xs font-bold tracking-wider text-sage-dark mb-1">STEP 01 潔顏</div>
+              <div class="font-medium text-charcoal mb-2">植萃淨透全效潔顏乳</div>
+              <p class="text-sm text-muted leading-relaxed">取約 1 顆黃豆大小加水起泡，輕柔按摩 20 秒後以微涼清水洗淨。</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-ivory border border-stone-200/60">
+              <div class="text-xs font-bold tracking-wider text-sage-dark mb-1">STEP 02 精華</div>
+              <div class="font-medium text-charcoal mb-2">植萃賦活全效精華</div>
+              <p class="text-sm text-muted leading-relaxed">100ml 大容量豪邁按壓 2–3 下，輕拍全臉與頸部，注入日間亮白保濕能量。</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-ivory border border-stone-200/60">
+              <div class="text-xs font-bold tracking-wider text-sage-dark mb-1">STEP 03 鎖水</div>
+              <div class="font-medium text-charcoal mb-2">植萃全效柔潤修護霜</div>
+              <p class="text-sm text-muted leading-relaxed">取 1 顆珍珠大小輕推吸收，撫平晨間乾燥，打造不黏膩的服貼妝前肌。</p>
+            </div>
+          </div>
+
+          <!-- Sunscreen Reminder Callout -->
+          <div class="p-4 sm:p-5 rounded-2xl bg-amber-50/80 border border-amber-200/80 flex items-start space-x-3">
+            <span class="text-lg">☀️</span>
+            <p class="text-xs sm:text-sm text-charcoal/90 leading-relaxed">
+              <strong class="text-amber-900">綻光小提醒：</strong>白天使用含維生素 A 醇與亮白植萃配方後，出門前請務必搭配防曬乳（SPF30 以上），守護整日無瑕光采！
+            </p>
+          </div>
+        </div>
+
+        <!-- Panel 2: Night -->
+        <div id="panel-night" class="routine-panel hidden space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-stone-100">
+            <div>
+              <h3 class="font-editorial text-xl sm:text-2xl font-medium text-charcoal">夜間修護儀式（約 3 分鐘｜深層緊緻與彈潤充電）</h3>
+              <p class="text-sm text-muted mt-1">把握夜間黃金修護時段，加強眼周與微笑紋局部潤澤。</p>
+            </div>
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-sage-light text-sage-dark text-xs font-medium self-start">
+              夜間深度修護
+            </span>
+          </div>
+
+          <!-- Night Lift & Compress Illustration -->
+          <div class="bg-sage-light/30 rounded-2xl p-4 border border-sage/20">
+            <svg viewBox="0 0 600 90" class="w-full h-auto" role="img" aria-label="夜間修護與濕敷示意插圖">
+              <circle cx="90" cy="45" r="28" fill="#FFFFFF" stroke="#5F7161" stroke-width="1.5" />
+              <text x="90" y="42" text-anchor="middle" font-size="11" font-weight="600" fill="#5F7161">01</text>
+              <text x="90" y="56" text-anchor="middle" font-size="9.5" fill="#2C2C2C">卸妝洗淨</text>
+              <line x1="126" y1="45" x2="264" y2="45" stroke="#5F7161" stroke-width="1.5" stroke-dasharray="4 4" />
+              <polygon points="264,41 272,45 264,49" fill="#5F7161" />
+
+              <circle cx="300" cy="45" r="28" fill="#FFFFFF" stroke="#5F7161" stroke-width="1.5" />
+              <text x="300" y="42" text-anchor="middle" font-size="11" font-weight="600" fill="#5F7161">02</text>
+              <text x="300" y="56" text-anchor="middle" font-size="9.5" fill="#2C2C2C">局部點塗/濕敷</text>
+              <line x1="336" y1="45" x2="474" y2="45" stroke="#5F7161" stroke-width="1.5" stroke-dasharray="4 4" />
+              <polygon points="474,41 482,45 474,49" fill="#5F7161" />
+
+              <circle cx="510" cy="45" r="28" fill="#FFFFFF" stroke="#C5A059" stroke-width="1.5" />
+              <text x="510" y="42" text-anchor="middle" font-size="11" font-weight="600" fill="#9C7A3C">03</text>
+              <text x="510" y="56" text-anchor="middle" font-size="9.5" fill="#2C2C2C">向上拉提封存</text>
+            </svg>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="p-5 rounded-2xl bg-ivory border border-stone-200/60">
+              <div class="text-xs font-bold tracking-wider text-sage-dark mb-1">STEP 01 潔顏</div>
+              <div class="font-medium text-charcoal mb-2">溫和卸除整日疲憊</div>
+              <p class="text-sm text-muted leading-relaxed">溫和洗去整日累積的灰塵、油脂與淡妝，讓毛孔卸下壓力、深呼吸。</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-ivory border border-stone-200/60">
+              <div class="text-xs font-bold tracking-wider text-sage-dark mb-1">STEP 02 精華疊擦</div>
+              <div class="font-medium text-charcoal mb-2">局部加強與每週濕敷</div>
+              <p class="text-sm text-muted leading-relaxed">全臉塗抹 2 下後，針對眼周、法令紋或暗沉處再點塗 1 下輕柔拉提。</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-ivory border border-stone-200/60">
+              <div class="text-xs font-bold tracking-wider text-sage-dark mb-1">STEP 03 封存</div>
+              <div class="font-medium text-charcoal mb-2">掌心溫熱拉提按壓</div>
+              <p class="text-sm text-muted leading-relaxed">取 1.5 顆珍珠大小於掌心溫熱後，由下往上輕柔按壓全臉與頸部，封存整夜精華。</p>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-sage-light/50 border border-sage/20 flex items-start space-x-3">
+            <span class="text-lg">✨</span>
+            <p class="text-xs sm:text-sm text-charcoal/90 leading-relaxed">
+              <strong class="text-sage-dark">居家沙龍級進階用法：</strong>每週可搭配化妝棉吸滿「植萃賦活全效精華 100ml」濕敷兩頰 5 分鐘，隔天上妝水亮感更明顯！
+            </p>
+          </div>
+        </div>
+
+        <!-- Panel 3: 7-Day Adaptation -->
+        <div id="panel-adapt" class="routine-panel hidden space-y-6">
+          <div class="pb-4 border-b border-stone-100">
+            <h3 class="font-editorial text-xl sm:text-2xl font-medium text-charcoal">給肌膚的溫柔適應期（前 7 天使用指引）</h3>
+            <p class="text-sm text-muted mt-1">本系列蘊含高機能維生素 A 醇與 8 重植物精萃，循序漸進建立耐受度，讓保養穩健有感。</p>
+          </div>
+
+          <!-- 7-Day Timeline Illustration -->
+          <div class="bg-champagne/40 rounded-2xl p-4 border border-stone-200/60">
+            <svg viewBox="0 0 600 84" class="w-full h-auto" role="img" aria-label="前 7 天漸進適應期時間軸插圖">
+              <rect x="30" y="20" width="250" height="44" rx="12" fill="#FFFFFF" stroke="#C5A059" stroke-width="1.5" />
+              <text x="155" y="38" text-anchor="middle" font-size="11" font-weight="600" fill="#9C7A3C">Day 1 – Day 3：夜間單次導入</text>
+              <text x="155" y="54" text-anchor="middle" font-size="9.5" fill="#66635E">建立耐受度・溫和熟悉成分</text>
+
+              <polygon points="292,36 306,42 292,48" fill="#5F7161" />
+
+              <rect x="318" y="20" width="252" height="44" rx="12" fill="#E4ECE5" stroke="#5F7161" stroke-width="1.5" />
+              <text x="444" y="38" text-anchor="middle" font-size="11" font-weight="600" fill="#48584A">Day 4 – Day 7+：早晚完整儀式</text>
+              <text x="444" y="54" text-anchor="middle" font-size="9.5" fill="#48584A">穩定綻放透亮與緊緻光采</text>
+            </svg>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="p-6 rounded-2xl bg-ivory border border-stone-200/70">
+              <span class="inline-block px-3 py-1 rounded-full bg-champagne text-gold-dark text-xs font-semibold mb-3">
+                第 1 – 3 天｜建立溫和耐受期
+              </span>
+              <h4 class="font-medium text-charcoal text-lg mb-2">建議先於「夜間」使用全套 3 步驟</h4>
+              <p class="text-sm text-muted leading-relaxed">
+                白天先以清水或潔顏乳清潔並做好保濕防曬，晚上再完整使用 01 潔顏 → 02 精華 → 03 修護霜，讓肌膚從容熟悉維生素 A 醇與植萃能量。
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-ivory border border-stone-200/70">
+              <span class="inline-block px-3 py-1 rounded-full bg-sage-light text-sage-dark text-xs font-semibold mb-3">
+                第 4 – 7 天起｜全效綻光啟動期
+              </span>
+              <h4 class="font-medium text-charcoal text-lg mb-2">無乾燥不適即可早晚安心使用</h4>
+              <p class="text-sm text-muted leading-relaxed">
+                肌膚適應後即可開啟早晚完整 3 分鐘儀式；若兩頰偏乾，可在 Step 03 多加半顆珍珠大小的修護霜加強潤澤。
+              </p>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-stone-100 border border-stone-200 flex items-start space-x-3">
+            <span class="text-lg">🌿</span>
+            <p class="text-xs sm:text-sm text-charcoal/85 leading-relaxed">
+              <strong>使用期間小叮嚀：</strong>使用這套全效三步驟期間，請先暫停使用其他高濃度果酸、水楊酸或磨砂去角質產品，避免過度清潔造成肌膚負擔。
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Offer & Pricing Section (方案選擇與價格錨定區) -->
+  <section id="offers" class="py-16 sm:py-24 bg-gradient-to-b from-champagne/70 to-ivory border-t border-stone-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-14">
+        <span class="text-xs tracking-[0.25em] text-gold-dark uppercase font-medium">Launch Exclusive Offers</span>
+        <h2 class="font-editorial text-2xl sm:text-4xl font-medium text-charcoal">
+          選擇最適合妳的綻光節奏，開啟每天 3 分鐘的自信保養。
+        </h2>
+        <p class="text-sm sm:text-base text-muted">
+          全館消費滿 <span class="text-sage-dark font-medium">NT$1,500</span> 即享宅配／超取免運優惠。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        
+        <!-- Offer 1: Hero 3-Step Set -->
+        <div class="relative bg-white rounded-[2rem] p-8 sm:p-9 shadow-soft border-2 border-sage-dark flex flex-col justify-between lg:col-span-1 order-first">
+          <div class="absolute -top-4 left-6 px-4 py-1 rounded-full bg-sage-dark text-ivory text-xs font-medium tracking-wider shadow-sm">
+            ★ 主力推薦｜現省 NT$1,060・享免運
+          </div>
+
+          <div>
+            <div class="mt-2 mb-4">
+              <span class="text-xs tracking-widest text-sage-dark font-medium uppercase">Complete 3-Step Set</span>
+              <h3 class="font-editorial text-2xl font-semibold text-charcoal mt-1">
+                ÉCLAT 艾克拉 植萃全效 3 步驟組
+              </h3>
+            </div>
+
+            <ul class="space-y-2 text-sm text-charcoal/85 mb-6 bg-ivory p-4 rounded-2xl border border-stone-200/60">
+              <li class="flex justify-between">
+                <span>• Step 01 植萃淨透全效潔顏乳</span>
+                <span class="text-muted">100ml</span>
+              </li>
+              <li class="flex justify-between">
+                <span>• Step 02 植萃賦活全效精華</span>
+                <span class="text-sage-dark font-medium">100ml</span>
+              </li>
+              <li class="flex justify-between">
+                <span>• Step 03 植萃全效柔潤修護霜</span>
+                <span class="text-muted">30ml</span>
+              </li>
+            </ul>
+
+            <!-- Step 03 Texture Selector for Cart -->
+            <div class="mb-6">
+              <label class="block text-xs font-medium text-charcoal mb-2">選擇 Step 03 修護霜質地：</label>
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" id="offer-tex-gel" onclick="selectOfferTexture('水感凝霜版（混合/油肌）')" class="py-2.5 px-3 rounded-xl text-xs font-medium border-2 border-sage-dark bg-sage-light/40 text-sage-dark transition-all">
+                  水感凝霜版
+                </button>
+                <button type="button" id="offer-tex-cream" onclick="selectOfferTexture('絲絨乳霜版（乾肌/熟齡）')" class="py-2.5 px-3 rounded-xl text-xs font-medium border border-stone-200 bg-white text-muted hover:border-sage/50 transition-all">
+                  絲絨乳霜版
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-baseline space-x-3 mb-5">
+              <span class="text-3xl sm:text-4xl font-editorial font-semibold text-sage-dark">NT$2,180</span>
+              <span class="text-sm text-muted line-through">原價 NT$3,240</span>
+            </div>
+
+            <button type="button" onclick="addHeroSetToCart()" class="w-full py-4 px-6 rounded-full bg-sage-dark hover:bg-sage text-ivory font-medium text-base tracking-wider shadow-soft transition-all flex items-center justify-center space-x-2">
+              <span>加入購物車｜立即享有免運</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Offer 2: Single Hero Essence 100ml -->
+        <div class="bg-white rounded-[2rem] p-8 sm:p-9 shadow-card border border-stone-200/80 flex flex-col justify-between">
+          <div>
+            <div class="mb-4">
+              <span class="inline-block px-3 py-1 rounded-full bg-champagne text-gold-dark text-xs font-medium mb-3">
+                發光核心單品｜3.3 倍大容量
+              </span>
+              <h3 class="font-editorial text-2xl font-medium text-charcoal">
+                植萃賦活全效精華 100ml
+              </h3>
+              <p class="font-editorial italic text-xs text-muted mt-1">Sérum Éclat Botanique</p>
+            </div>
+
+            <p class="text-sm text-muted leading-relaxed mb-6">
+              100ml 奢華大容量，適合想先升級現有保養步驟、加強改善蠟黃暗沉與撫平初老細紋的族群，早晚豪邁擦也不心疼。
+            </p>
+
+            <div class="p-4 rounded-2xl bg-ivory border border-stone-200/60 text-xs text-charcoal/80 space-y-1.5 mb-6">
+              <div>✓ 蘊含傳明酸、維生素 C 糖苷、維生素 A 醇</div>
+              <div>✓ 8 重植物萃取精露溫和安撫</div>
+              <div>✓ 可搭配化妝棉每週濕敷修護</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-baseline space-x-3 mb-5">
+              <span class="text-3xl font-editorial font-semibold text-charcoal">NT$1,280</span>
+              <span class="text-sm text-muted line-through">原價 NT$1,580</span>
+            </div>
+
+            <button type="button" onclick="addToCart('essence-100', '植萃賦活全效精華 100ml', 1280, 'Sérum Éclat Botanique 100ml')" class="w-full py-3.5 px-6 rounded-full bg-white hover:bg-champagne text-charcoal border border-charcoal/80 font-medium text-sm tracking-wider transition-all">
+              加入購物車
+            </button>
+          </div>
+        </div>
+
+        <!-- Offer 3: Entry Cleanser 100ml -->
+        <div class="bg-white rounded-[2rem] p-8 sm:p-9 shadow-card border border-stone-200/80 flex flex-col justify-between">
+          <div>
+            <div class="mb-4">
+              <span class="inline-block px-3 py-1 rounded-full bg-sage-light text-sage-dark text-xs font-medium mb-3">
+                入門體驗｜無皂鹼溫和洗淨
+              </span>
+              <h3 class="font-editorial text-2xl font-medium text-charcoal">
+                植萃淨透全效潔顏乳 100ml
+              </h3>
+              <p class="font-editorial italic text-xs text-muted mt-1">Douceur Nettoyante Éclat</p>
+            </div>
+
+            <p class="text-sm text-muted leading-relaxed mb-6">
+              低門檻認識 ÉCLAT 艾克拉的第一步，感受溫和洗淨不緊繃的清爽水潤膚觸，為後續保養打好基底。
+            </p>
+
+            <div class="p-4 rounded-2xl bg-ivory border border-stone-200/60 text-xs text-charcoal/80 space-y-1.5 mb-6">
+              <div>✓ 細緻綿密泡沫，溫和帶走多餘油脂</div>
+              <div>✓ 洗後水潤柔嫩、不乾澀緊繃</div>
+              <div>✓ 適合早晚日常潔顏使用</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-baseline space-x-3 mb-5">
+              <span class="text-3xl font-editorial font-semibold text-charcoal">NT$480</span>
+              <span class="text-sm text-muted line-through">原價 NT$580</span>
+            </div>
+
+            <button type="button" onclick="addToCart('cleanser-100', '植萃淨透全效潔顏乳 100ml', 480, 'Douceur Nettoyante Éclat 100ml')" class="w-full py-3.5 px-6 rounded-full bg-white hover:bg-champagne text-charcoal border border-charcoal/80 font-medium text-sm tracking-wider transition-all">
+              加入購物車
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Interactive FAQ Accordion (常見問答) -->
+  <section id="faq" class="py-16 sm:py-24 bg-ivory">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center space-y-3 mb-12">
+        <span class="text-xs tracking-[0.25em] text-sage-dark uppercase font-medium">Questions & Answers</span>
+        <h2 class="font-editorial text-2xl sm:text-4xl font-medium text-charcoal">常見問題</h2>
+      </div>
+
+      <div class="space-y-4">
+        <!-- FAQ 1 -->
+        <div class="bg-white rounded-2xl border border-stone-200/80 overflow-hidden shadow-card">
+          <button type="button" onclick="toggleFaq(1)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-champagne/30 transition-colors">
+            <span class="font-medium text-charcoal text-base">Q1：這套產品適合什麼膚質？敏感肌或混合肌可以用嗎？</span>
+            <span id="faq-icon-1" class="text-sage-dark text-xl font-light transition-transform duration-200">+</span>
+          </button>
+          <div id="faq-ans-1" class="hidden px-6 pb-5 text-sm sm:text-base text-muted leading-relaxed border-t border-stone-100 pt-4">
+            適合 28–48 歲一般肌、混合肌與乾燥缺水肌。配方結合 8 重植萃舒緩成分與高效活性成分，建議初次使用先依「前 7 天適應期」從夜間開始，並可先於耳後或下顎線局部測試；Step 03 修護霜亦可依膚質選擇「水感凝霜版（混合/油肌）」或「絲絨乳霜版（乾肌）」。
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="bg-white rounded-2xl border border-stone-200/80 overflow-hidden shadow-card">
+          <button type="button" onclick="toggleFaq(2)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-champagne/30 transition-colors">
+            <span class="font-medium text-charcoal text-base">Q2：白天可以擦嗎？需要注意什麼？</span>
+            <span id="faq-icon-2" class="text-sage-dark text-xl font-light transition-transform duration-200">+</span>
+          </button>
+          <div id="faq-ans-2" class="hidden px-6 pb-5 text-sm sm:text-base text-muted leading-relaxed border-t border-stone-100 pt-4">
+            可以。白天使用能協助提亮膚色與維持水潤，但因含有維生素 A 醇與亮白成分，白天出門前務必確實做好防曬（建議使用 SPF30 以上防曬乳），亮白與緊緻效果才能完整發揮。
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="bg-white rounded-2xl border border-stone-200/80 overflow-hidden shadow-card">
+          <button type="button" onclick="toggleFaq(3)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-champagne/30 transition-colors">
+            <span class="font-medium text-charcoal text-base">Q3：懷孕或哺乳期間可以使用嗎？</span>
+            <span id="faq-icon-3" class="text-sage-dark text-xl font-light transition-transform duration-200">+</span>
+          </button>
+          <div id="faq-ans-3" class="hidden px-6 pb-5 text-sm sm:text-base text-muted leading-relaxed border-t border-stone-100 pt-4">
+            本系列含有維生素 A 醇與植萃成分，若正處於懷孕、備孕或哺乳階段，建議先諮詢婦產科醫師或專業人員後再決定是否使用。
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="bg-white rounded-2xl border border-stone-200/80 overflow-hidden shadow-card">
+          <button type="button" onclick="toggleFaq(4)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-champagne/30 transition-colors">
+            <span class="font-medium text-charcoal text-base">Q4：一組大約可以用多久？</span>
+            <span id="faq-icon-4" class="text-sage-dark text-xl font-light transition-transform duration-200">+</span>
+          </button>
+          <div id="faq-ans-4" class="hidden px-6 pb-5 text-sm sm:text-base text-muted leading-relaxed border-t border-stone-100 pt-4">
+            依個人每日用量與是否搭配局部加強／濕敷而略有不同，一般 30ml 修護霜約可使用 3–4 週，100ml 大容量精華液與潔顏乳約可使用 6–8 週。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Closing CTA Banner -->
+  <section class="py-16 sm:py-20 bg-sage-dark text-ivory">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+      <span class="font-editorial italic text-gold-light text-lg sm:text-xl block">
+        L’éclat de chaque jour
+      </span>
+      <h2 class="font-editorial text-2xl sm:text-4xl font-medium leading-snug">
+        把時間留給真正重要的事，把光采留給每天的自己。
+      </h2>
+      <p class="text-sm sm:text-base text-ivory/80 max-w-xl mx-auto font-light">
+        立即體驗 ÉCLAT 艾克拉植萃全效 3 步驟組，早晚 3 分鐘，感受肌膚由內而外綻放的透亮與緊緻。
+      </p>
+      <div class="pt-2">
+        <button type="button" onclick="addHeroSetToCart()" class="px-9 py-4 rounded-full bg-gold hover:bg-gold-light text-charcoal font-semibold text-base tracking-wider shadow-lg transition-all transform hover:-translate-y-0.5">
+          立即下單｜領取首購免運優惠 NT$2,180
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-stone-400 py-12 px-4 sm:px-6 lg:px-8 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-stone-700/80">
+      <div>
+        <div class="font-editorial text-2xl tracking-[0.2em] text-ivory mb-2">ÉCLAT 艾克拉</div>
+        <p class="text-stone-400 leading-relaxed">
+          法式植萃全效保養品牌。專為 28–48 歲女性設計的 3 分鐘縮時保養儀式，以正面自信態度綻放每個階段的自然光采。
+        </p>
+      </div>
+      <div>
+        <div class="text-ivory font-medium mb-3">顧客服務與購物須知</div>
+        <ul class="space-y-2 text-stone-400">
+          <li>• 全館單筆滿 NT$1,500 享免運費（未滿酌收 NT$80 物流費）</li>
+          <li>• 產品均已完成衛生福利部化粧品產品登錄</li>
+          <li>• 客服服務時間：週一至週五 09:30 – 18:00</li>
+        </ul>
+      </div>
+      <div>
+        <div class="text-ivory font-medium mb-3">安心使用提醒</div>
+        <p class="text-stone-400 leading-relaxed">
+          本產品屬一般保養用途，無任何醫療效能。初次使用建議先於局部肌膚測試；使用後若有持續不適，請暫停使用並諮詢專業醫師。
+        </p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-2">
+      <span>© 2026 ÉCLAT 艾克拉 Botanical Skincare. All Rights Reserved.</span>
+      <span>Designed for Effortless Radiance</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Sticky Order Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-30 md:hidden bg-white/95 backdrop-blur-md border-t border-stone-200 px-4 py-3 flex items-center justify-between shadow-lg">
+    <div>
+      <div class="text-[11px] text-sage-dark font-medium">植萃全效 3 步驟組（免運）</div>
+      <div class="flex items-baseline space-x-2">
+        <span class="font-editorial text-lg font-bold text-charcoal">NT$2,180</span>
+        <span class="text-xs text-muted line-through">NT$3,240</span>
+      </div>
+    </div>
+    <button type="button" onclick="addHeroSetToCart()" class="px-5 py-2.5 rounded-full bg-sage-dark text-ivory text-sm font-medium tracking-wide shadow-sm">
+      立即選購
+    </button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-24 right-4 z-50 transform translate-x-full opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-charcoal text-ivory px-5 py-3.5 rounded-2xl shadow-xl flex items-center space-x-3 border border-gold/40">
+      <span class="w-6 h-6 rounded-full bg-sage text-ivory flex items-center justify-center text-xs">✓</span>
+      <span id="toast-message" class="text-sm font-medium">已加入購物車</span>
+    </div>
+  </div>
+
+  <!-- Slide-Over Shopping Cart Drawer -->
+  <div id="cart-drawer-backdrop" onclick="toggleCart(false)" class="fixed inset-0 z-50 bg-charcoal/50 backdrop-blur-xs hidden transition-opacity"></div>
+  <aside id="cart-drawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-ivory shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <!-- Drawer Header -->
+    <div class="px-6 py-5 bg-white border-b border-stone-200 flex items-center justify-between">
+      <div>
+        <h3 class="font-editorial text-xl font-medium text-charcoal">您的購物清單</h3>
+        <p id="free-shipping-text" class="text-xs text-sage-dark mt-0.5">再差 NT$1,500 即享免運優惠</p>
+      </div>
+      <button type="button" onclick="toggleCart(false)" aria-label="關閉購物車" class="p-2 rounded-full hover:bg-champagne text-muted hover:text-charcoal">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Free Shipping Progress Bar -->
+    <div class="bg-champagne/60 px-6 py-2.5 border-b border-stone-200/70">
+      <div class="w-full h-2 bg-stone-200 rounded-full overflow-hidden">
+        <div id="free-shipping-bar" class="h-full bg-sage-dark transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items List -->
+    <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+      <!-- Empty state or items injected via JS -->
+    </div>
+
+    <!-- Order Bump (結帳頁加價購) -->
+    <div class="px-6 py-4 bg-sage-light/50 border-t border-sage/20">
+      <label class="flex items-start space-x-3 cursor-pointer">
+        <input type="checkbox" id="order-bump-checkbox" onchange="toggleOrderBump(this.checked)" class="mt-1 w-4 h-4 rounded text-sage-dark focus:ring-sage-dark border-stone-300" />
+        <div class="flex-1 text-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-semibold text-sage-dark">🎁 結帳專屬加價購｜現省 NT$181</span>
+            <span class="font-bold text-charcoal">+ NT$399</span>
+          </div>
+          <p class="text-charcoal/85 mt-0.5">
+            加購「植萃保養卸妝乳 100ml」（原價 NT$580），下班溫和卸除淡妝與防曬。
+          </p>
+        </div>
+      </label>
+    </div>
+
+    <!-- Drawer Footer / Checkout Summary -->
+    <div class="p-6 bg-white border-t border-stone-200 space-y-4">
+      <div class="space-y-1.5 text-sm">
+        <div class="flex justify-between text-muted">
+          <span>商品小計</span>
+          <span id="cart-subtotal">NT$0</span>
+        </div>
+        <div class="flex justify-between text-muted">
+          <span>運費（滿 NT$1,500 免運）</span>
+          <span id="cart-shipping">NT$80</span>
+        </div>
+        <div class="flex justify-between text-base font-semibold text-charcoal pt-2 border-t border-stone-100">
+          <span>應付總金額</span>
+          <span id="cart-total" class="font-editorial text-xl text-sage-dark">NT$0</span>
+        </div>
+      </div>
+
+      <button type="button" onclick="openCheckoutModal()" id="checkout-btn" disabled class="w-full py-3.5 px-6 rounded-full bg-sage-dark disabled:bg-stone-300 hover:bg-sage text-ivory font-medium text-sm tracking-wider transition-all shadow-sm">
+        前往結帳
+      </button>
+    </div>
+  </aside>
+
+  <!-- Order Confirmation Modal (Replaces alert/confirm) -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/60 backdrop-blur-xs">
+    <div class="bg-ivory rounded-[2rem] max-w-md w-full p-7 sm:p-8 shadow-2xl border border-white relative">
+      <h3 class="font-editorial text-2xl font-semibold text-charcoal mb-2">確認您的首購訂單</h3>
+      <p class="text-xs text-muted mb-5">填寫收件資訊，即刻開啟每天 3 分鐘的法式植萃綻光儀式。</p>
+
+      <form onsubmit="submitOrder(event)" class="space-y-4 text-sm">
+        <div>
+          <label class="block text-xs font-medium text-charcoal mb-1">收件人姓名</label>
+          <input type="text" required placeholder="請輸入真實姓名" class="w-full px-4 py-2.5 rounded-xl bg-white border border-stone-300 focus:outline-none focus:border-sage-dark" />
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-charcoal mb-1">聯絡手機</label>
+          <input type="tel" required placeholder="0912-345-678" class="w-full px-4 py-2.5 rounded-xl bg-white border border-stone-300 focus:outline-none focus:border-sage-dark" />
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-charcoal mb-1">配送方式與地址</label>
+          <input type="text" required placeholder="請輸入宅配地址或 7-11 / 全家門市名稱" class="w-full px-4 py-2.5 rounded-xl bg-white border border-stone-300 focus:outline-none focus:border-sage-dark" />
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-champagne/80 flex justify-between items-center text-sm font-medium">
+          <span>訂單應付總額</span>
+          <span id="modal-total-amount" class="font-editorial text-lg text-sage-dark font-bold">NT$0</span>
+        </div>
+
+        <div class="flex gap-3 pt-2">
+          <button type="button" onclick="closeCheckoutModal()" class="flex-1 py-3 rounded-full border border-stone-300 text-charcoal hover:bg-stone-100 transition-colors">
+            返回修改
+          </button>
+          <button type="submit" class="flex-1 py-3 rounded-full bg-sage-dark hover:bg-sage text-ivory font-medium shadow-sm transition-colors">
+            送出訂單
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Order Success Message Box -->
+  <div id="success-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/60 backdrop-blur-xs">
+    <div class="bg-ivory rounded-[2rem] max-w-md w-full p-8 shadow-2xl border border-white text-center space-y-4">
+      <div class="w-14 h-14 rounded-full bg-sage-light text-sage-dark mx-auto flex items-center justify-center text-2xl">
+        ✓
+      </div>
+      <h3 class="font-editorial text-2xl font-semibold text-charcoal">感謝您的訂購！</h3>
+      <p class="text-sm text-muted leading-relaxed">
+        我們已收到您的 <strong>ÉCLAT 艾克拉</strong> 訂單，包裹內將隨附《3 分鐘法式植萃綻光保養指南小卡》，陪伴妳自信發光。
+      </p>
+      <button type="button" onclick="closeSuccessModal()" class="w-full py-3 rounded-full bg-sage-dark text-ivory text-sm font-medium tracking-wider">
+        完成並返回頁面
+      </button>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript Logic -->
+  <script>
+    // State Management
+    let selectedStep3Texture = '水感凝霜版（混合/油肌）';
+    let cart = [];
+
+    // Mobile Navigation Toggle
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    // Step 03 Texture Preview Toggle (Section 4)
+    function switchStep3Texture(type) {
+      const btnGel = document.getElementById('btn-texture-gel');
+      const btnCream = document.getElementById('btn-texture-cream');
+      const desc = document.getElementById('texture-preview-desc');
+
+      if (type === 'gel') {
+        btnGel.className = 'py-2 px-2 rounded-xl text-xs font-medium transition-all bg-sage-dark text-ivory shadow-sm';
+        btnCream.className = 'py-2 px-2 rounded-xl text-xs font-medium transition-all text-muted hover:text-charcoal';
+        desc.innerHTML = '<strong class="text-sage-dark">適合混合肌 / 油性肌 / 春夏季節：</strong>輕盈水凝質地，一抹化水不黏膩，妝前使用服貼不起屑，清爽封存水潤光澤。';
+        selectOfferTexture('水感凝霜版（混合/油肌）');
+      } else {
+        btnCream.className = 'py-2 px-2 rounded-xl text-xs font-medium transition-all bg-sage-dark text-ivory shadow-sm';
+        btnGel.className = 'py-2 px-2 rounded-xl text-xs font-medium transition-all text-muted hover:text-charcoal';
+        desc.innerHTML = '<strong class="text-sage-dark">適合乾性肌 / 熟齡肌 / 秋冬季節：</strong>絲絨般細緻潤澤質地，掌心溫熱按壓即融，深度滋養並撫平乾燥細紋。';
+        selectOfferTexture('絲絨乳霜版（乾肌/熟齡）');
+      }
+    }
+
+    // Offer Card Step 03 Texture Selector (Section 7)
+    function selectOfferTexture(textureLabel) {
+      selectedStep3Texture = textureLabel;
+      const btnGel = document.getElementById('offer-tex-gel');
+      const btnCream = document.getElementById('offer-tex-cream');
+
+      if (textureLabel.includes('水感凝霜')) {
+        btnGel.className = 'py-2.5 px-3 rounded-xl text-xs font-medium border-2 border-sage-dark bg-sage-light/40 text-sage-dark transition-all';
+        btnCream.className = 'py-2.5 px-3 rounded-xl text-xs font-medium border border-stone-200 bg-white text-muted hover:border-sage/50 transition-all';
+      } else {
+        btnCream.className = 'py-2.5 px-3 rounded-xl text-xs font-medium border-2 border-sage-dark bg-sage-light/40 text-sage-dark transition-all';
+        btnGel.className = 'py-2.5 px-3 rounded-xl text-xs font-medium border border-stone-200 bg-white text-muted hover:border-sage/50 transition-all';
+      }
+    }
+
+    // Add Single Step 03 Cream to Cart (Section 4)
+    function addSingleCreamToCart() {
+      const isGel = selectedStep3Texture.includes('水感');
+      const id = isGel ? 'cream-30-gel' : 'cream-30-cream';
+      addToCart(id, '植萃全效柔潤修護霜 30ml', 980, selectedStep3Texture);
+    }
+
+    // Ingredient Category Filter (Section 5)
+    function filterIngredients(category) {
+      const buttons = document.querySelectorAll('.ing-filter-btn');
+      buttons.forEach(btn => {
+        btn.className = 'ing-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-charcoal border border-stone-200 hover:bg-champagne';
+      });
+      const activeBtn = document.getElementById(`ing-filter-${category}`);
+      if (activeBtn) {
+        activeBtn.className = 'ing-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-sage-dark text-ivory shadow-sm';
+      }
+
+      const cards = document.querySelectorAll('.ing-card');
+      cards.forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Routine Guide Tabs (Section 6)
+    function switchRoutineTab(tabName) {
+      const tabs = ['morning', 'night', 'adapt'];
+      tabs.forEach(t => {
+        const btn = document.getElementById(`tab-${t}`);
+        const panel = document.getElementById(`panel-${t}`);
+        if (t === tabName) {
+          btn.className = 'routine-tab px-5 py-3 rounded-full text-sm font-medium transition-all bg-sage-dark text-ivory shadow-sm';
+          panel.classList.remove('hidden');
+        } else {
+          btn.className = 'routine-tab px-5 py-3 rounded-full text-sm font-medium transition-all bg-white text-charcoal border border-stone-200 hover:bg-champagne';
+          panel.classList.add('hidden');
+        }
+      });
+    }
+
+    // FAQ Accordion (Section 8)
+    function toggleFaq(index) {
+      const ans = document.getElementById(`faq-ans-${index}`);
+      const icon = document.getElementById(`faq-icon-${index}`);
+      const isHidden = ans.classList.contains('hidden');
+
+      if (isHidden) {
+        ans.classList.remove('hidden');
+        icon.textContent = '−';
+      } else {
+        ans.classList.add('hidden');
+        icon.textContent = '+';
+      }
+    }
+
+    // Toast Helper
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = message;
+      toast.classList.remove('translate-x-full', 'opacity-0');
+      setTimeout(() => {
+        toast.classList.add('translate-x-full', 'opacity-0');
+      }, 2400);
+    }
+
+    // Shopping Cart Functions
+    function toggleCart(open) {
+      const backdrop = document.getElementById('cart-drawer-backdrop');
+      const drawer = document.getElementById('cart-drawer');
+      if (open) {
+        backdrop.classList.remove('hidden');
+        drawer.classList.remove('translate-x-full');
+      } else {
+        backdrop.classList.add('hidden');
+        drawer.classList.add('translate-x-full');
+      }
+    }
+
+    function addHeroSetToCart() {
+      const id = `hero-set-${selectedStep3Texture.includes('水感') ? 'gel' : 'cream'}`;
+      addToCart(id, '植萃全效 3 步驟組', 2180, `潔顏 100ml + 精華 100ml + ${selectedStep3Texture}`);
+    }
+
+    function addToCart(id, name, price, subtitle) {
+      const existing = cart.find(item => item.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ id, name, price, subtitle, qty: 1 });
+      }
+      renderCart();
+      showToast(`已加入「${name}」`);
+      toggleCart(true);
+    }
+
+    function updateQty(id, delta) {
+      const idx = cart.findIndex(item => item.id === id);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        if (id === 'order-bump-makeup-remover') {
+          document.getElementById('order-bump-checkbox').checked = false;
+        }
+        cart.splice(idx, 1);
+      }
+      renderCart();
+    }
+
+    function toggleOrderBump(checked) {
+      const bumpId = 'order-bump-makeup-remover';
+      if (checked) {
+        const existing = cart.find(item => item.id === bumpId);
+        if (!existing) {
+          cart.push({
+            id: bumpId,
+            name: '【加價購】植萃保養卸妝乳 100ml',
+            price: 399,
+            subtitle: '原價 NT$580・結帳專屬優惠',
+            qty: 1
+          });
+        }
+      } else {
+        cart = cart.filter(item => item.id !== bumpId);
+      }
+      renderCart();
+    }
+
+    function renderCart() {
+      const container = document.getElementById('cart-items-container');
+      const badge = document.getElementById('nav-cart-badge');
+      const subtotalEl = document.getElementById('cart-subtotal');
+      const shippingEl = document.getElementById('cart-shipping');
+      const totalEl = document.getElementById('cart-total');
+      const freeShipText = document.getElementById('free-shipping-text');
+      const freeShipBar = document.getElementById('free-shipping-bar');
+      const checkoutBtn = document.getElementById('checkout-btn');
+
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      if (badge) {
+        badge.textContent = totalQty;
+      }
+
+      if (!container) return;
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-12 space-y-3">
+            <p class="text-sm text-muted">您的購物車目前是空的</p>
+            <button type="button" onclick="toggleCart(false); addHeroSetToCart();" class="px-5 py-2.5 rounded-full bg-sage-light text-sage-dark text-xs font-medium hover:bg-sage hover:text-ivory transition-colors">
+              + 一鍵加入主力 3 步驟組 (NT$2,180)
+            </button>
+          </div>
+        `;
+        if (subtotalEl) subtotalEl.textContent = 'NT$0';
+        if (shippingEl) shippingEl.textContent = 'NT$0';
+        if (totalEl) totalEl.textContent = 'NT$0';
+        if (freeShipText) freeShipText.textContent = '全館單筆滿 NT$1,500 即享免運優惠';
+        if (freeShipBar) freeShipBar.style.width = '0%';
+        if (checkoutBtn) checkoutBtn.disabled = true;
+        return;
+      }
+
+      container.innerHTML = cart.map(item => `
+        <div class="bg-white p-4 rounded-2xl border border-stone-200/80 flex items-center justify-between gap-3">
+          <div class="flex-1 min-w-0">
+            <div class="font-medium text-sm text-charcoal truncate">${item.name}</div>
+            <div class="text-xs text-muted truncate mt-0.5">${item.subtitle}</div>
+            <div class="font-editorial text-sm font-semibold text-sage-dark mt-1.5">NT$${(item.price * item.qty).toLocaleString()}</div>
+          </div>
+          <div class="flex items-center space-x-2 bg-ivory px-2.5 py-1 rounded-full border border-stone-200">
+            <button type="button" onclick="updateQty('${item.id}', -1)" class="w-6 h-6 text-charcoal hover:text-sage-dark font-medium">−</button>
+            <span class="text-xs font-medium w-4 text-center">${item.qty}</span>
+            <button type="button" onclick="updateQty('${item.id}', 1)" class="w-6 h-6 text-charcoal hover:text-sage-dark font-medium">+</button>
+          </div>
+        </div>
+      `).join('');
+
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const freeThreshold = 1500;
+      const shipping = subtotal >= freeThreshold ? 0 : 80;
+      const finalTotal = subtotal + shipping;
+
+      subtotalEl.textContent = `NT$${subtotal.toLocaleString()}`;
+      shippingEl.textContent = shipping === 0 ? '免運費' : `NT$${shipping}`;
+      totalEl.textContent = `NT$${finalTotal.toLocaleString()}`;
+      checkoutBtn.disabled = false;
+
+      if (subtotal >= freeThreshold) {
+        freeShipText.innerHTML = '🎉 恭喜！您已享有<strong>全館免運費優惠</strong>';
+        freeShipBar.style.width = '100%';
+      } else {
+        const diff = freeThreshold - subtotal;
+        freeShipText.innerHTML = `再差 <strong>NT$${diff.toLocaleString()}</strong> 即享免運優惠`;
+        freeShipBar.style.width = `${Math.min(100, (subtotal / freeThreshold) * 100)}%`;
+      }
+    }
+
+    // Checkout Modal Flow
+    function openCheckoutModal() {
+      const totalText = document.getElementById('cart-total').textContent;
+      document.getElementById('modal-total-amount').textContent = totalText;
+      toggleCart(false);
+      const modal = document.getElementById('checkout-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCheckoutModal() {
+      const modal = document.getElementById('checkout-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function submitOrder(e) {
+      e.preventDefault();
+      closeCheckoutModal();
+      cart = [];
+      document.getElementById('order-bump-checkbox').checked = false;
+      renderCart();
+      const successModal = document.getElementById('success-modal');
+      successModal.classList.remove('hidden');
+      successModal.classList.add('flex');
+    }
+
+    function closeSuccessModal() {
+      const successModal = document.getElementById('success-modal');
+      successModal.classList.add('hidden');
+      successModal.classList.remove('flex');
+    }
+
+    // Initialize empty cart state on load
+    window.addEventListener('DOMContentLoaded', () => {
+      renderCart();
+    });
+  </script>
+</body>
+</html>
