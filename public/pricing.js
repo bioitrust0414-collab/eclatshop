@@ -1,7 +1,9 @@
 (function (root) {
+  const freeShippingThreshold = 1000;
+  const standardShippingFee = 80;
   const products = {
     cleanser: { name: '植萃淨透全效潔顏乳 100ml', originalPrice: 580, singlePrice: 480 },
-    serum: { name: '植萃賦活全效精華 100ml', originalPrice: 1580, singlePrice: 1280 },
+    serum: { name: '植萃賦活全效精華 80ml', originalPrice: 1000, singlePrice: 1000 },
     cream: { name: '植萃全效柔潤修護霜 30ml', originalPrice: 1180, singlePrice: 980 }
   };
 
@@ -19,7 +21,12 @@
     return Math.round(getOriginalTotal(productIds) * discountRate);
   }
 
-  const pricing = { products, getOriginalTotal, getBundlePrice };
+  function getShippingCost(subtotal) {
+    if (!Number.isFinite(subtotal) || subtotal < 0) throw new Error('無效商品小計');
+    return subtotal >= freeShippingThreshold ? 0 : standardShippingFee;
+  }
+
+  const pricing = { products, getOriginalTotal, getBundlePrice, freeShippingThreshold, getShippingCost };
   root.ECLAT_PRICING = pricing;
   if (typeof module !== 'undefined' && module.exports) module.exports = pricing;
 })(typeof window !== 'undefined' ? window : globalThis);
