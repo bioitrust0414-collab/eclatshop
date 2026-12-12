@@ -134,7 +134,7 @@
 
         <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
           <button type="button" onclick="addHeroSetToCart()" class="w-full sm:w-auto px-8 py-4 rounded-full bg-sage-dark hover:bg-sage text-ivory font-medium text-sm sm:text-base tracking-wider shadow-soft transition-all">
-            選擇三步保養組｜NT$2,180
+            選擇三步保養組｜NT$2,505
           </button>
           <a href="#three-steps" class="w-full sm:w-auto px-7 py-4 rounded-full bg-white hover:bg-champagne text-charcoal border border-stone-300 text-sm font-medium tracking-wider transition-all text-center">
             看看三步保養步驟 ↓
@@ -192,8 +192,8 @@
           </svg>
 
           <div class="mt-2 flex items-center justify-between text-xs bg-white/90 rounded-2xl px-4 py-3 border border-stone-200/70">
-            <span class="text-muted">首發組合特惠（原價 NT$3,240）</span>
-            <span class="font-editorial text-lg font-bold text-sage-dark">NT$2,180</span>
+            <span class="text-muted">完整三步組｜原價 NT$3,340・75 折</span>
+            <span class="font-editorial text-lg font-bold text-sage-dark">NT$2,505</span>
           </div>
         </div>
       </div>
@@ -411,7 +411,7 @@
                 + 單瓶加入購物車 (NT$1,280)
               </button>
               <button type="button" onclick="addHeroSetToCart()" class="px-5 py-3 rounded-full bg-champagne hover:bg-gold-light/50 text-charcoal text-sm font-medium transition-all">
-                直接帶走完整 3 步驟組 (NT$2,180)
+                直接帶走完整 3 步驟組 (NT$2,505)
               </button>
             </div>
           </div>
@@ -498,7 +498,7 @@
                 + 單瓶加入購物車 (NT$980)
               </button>
               <a href="#offers" class="text-xs sm:text-sm text-sage-dark hover:underline font-medium px-2">
-                合購 3 步驟組現省 NT$1,060 →
+                合購 3 步驟組 75 折・現省 NT$835 →
               </a>
             </div>
           </div>
@@ -745,149 +745,82 @@
     </div>
   </section>
 
-  <!-- 7. Offer & Pricing Section (方案選擇與價格錨定區) -->
+  <!-- 7. Offer & Pricing Section -->
   <section id="offers" class="py-16 sm:py-24 bg-gradient-to-b from-champagne/70 to-ivory border-t border-stone-200/70">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto space-y-4 mb-14">
-        <span class="text-xs tracking-[0.25em] text-gold-dark uppercase font-medium">Launch Exclusive Offers</span>
-        <h2 class="font-editorial text-2xl sm:text-4xl font-medium text-charcoal">
-          選擇適合自己的日常保養組合。
-        </h2>
-        <p class="text-sm sm:text-base text-muted">
-          全館消費滿 <span class="text-sage-dark font-medium">NT$1,500</span> 即享宅配／超取免運優惠。
-        </p>
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-10">
+        <span class="text-xs tracking-[0.25em] text-gold-dark uppercase font-medium">ÉCLAT Set Offers</span>
+        <h2 class="font-editorial text-2xl sm:text-4xl font-medium text-charcoal">從單品到三步完整組，依照日常需要選擇。</h2>
+        <p class="text-sm sm:text-base text-muted leading-relaxed">單品沿用頁面優惠價；指定雙件組按原價合計 8 折，三件組按原價合計 75 折。</p>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
-        
-        <!-- Offer 1: Hero 3-Step Set -->
-        <div class="relative bg-white rounded-[2rem] p-8 sm:p-9 shadow-soft border-2 border-sage-dark flex flex-col justify-between lg:col-span-1 order-first">
-          <div class="absolute -top-4 left-6 px-4 py-1 rounded-full bg-sage-dark text-ivory text-xs font-medium tracking-wider shadow-sm">
-            ★ 主力推薦｜現省 NT$1,060・享免運
-          </div>
-
-          <div>
-            <div class="mt-2 mb-4">
-              <span class="text-xs tracking-widest text-sage-dark font-medium uppercase">Complete 3-Step Set</span>
-              <h3 class="font-editorial text-2xl font-semibold text-charcoal mt-1">
-                ÉCLAT 艾克拉 植萃全效 3 步驟組
-              </h3>
-            </div>
-
-            <ul class="space-y-2 text-sm text-charcoal/85 mb-6 bg-ivory p-4 rounded-2xl border border-stone-200/60">
-              <li class="flex justify-between">
-                <span>• Step 01 植萃淨透全效潔顏乳</span>
-                <span class="text-muted">100ml</span>
-              </li>
-              <li class="flex justify-between">
-                <span>• Step 02 植萃賦活全效精華</span>
-                <span class="text-sage-dark font-medium">100ml</span>
-              </li>
-              <li class="flex justify-between">
-                <span>• Step 03 植萃全效柔潤修護霜</span>
-                <span class="text-muted">30ml</span>
-              </li>
-            </ul>
-
-            <!-- Step 03 Texture Selector for Cart -->
-            <div class="mb-6">
-              <label class="block text-xs font-medium text-charcoal mb-2">選擇 Step 03 修護霜質地：</label>
-              <div class="grid grid-cols-2 gap-2">
-                <button type="button" id="offer-tex-gel" onclick="selectOfferTexture('水感凝霜版（混合/油肌）')" class="py-2.5 px-3 rounded-xl text-xs font-medium border-2 border-sage-dark bg-sage-light/40 text-sage-dark transition-all">
-                  水感凝霜版
-                </button>
-                <button type="button" id="offer-tex-cream" onclick="selectOfferTexture('絲絨乳霜版（乾肌/熟齡）')" class="py-2.5 px-3 rounded-xl text-xs font-medium border border-stone-200 bg-white text-muted hover:border-sage/50 transition-all">
-                  絲絨乳霜版
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <div>
-            <div class="flex items-baseline space-x-3 mb-5">
-              <span class="text-3xl sm:text-4xl font-editorial font-semibold text-sage-dark">NT$2,180</span>
-              <span class="text-sm text-muted line-through">原價 NT$3,240</span>
-            </div>
-
-            <button type="button" onclick="addHeroSetToCart()" class="w-full py-4 px-6 rounded-full bg-sage-dark hover:bg-sage text-ivory font-medium text-base tracking-wider shadow-soft transition-all flex items-center justify-center space-x-2">
-              <span>加入購物車｜立即享有免運</span>
-            </button>
-          </div>
+      <div class="max-w-4xl mx-auto mb-8 rounded-2xl bg-white/80 border border-stone-200/70 p-5 sm:p-6">
+        <p class="text-xs font-semibold tracking-wider text-sage-dark mb-3">單品優惠價</p>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm">
+          <div class="flex justify-between gap-2"><span>潔顏乳</span><span class="font-semibold">NT$480</span></div>
+          <div class="flex justify-between gap-2"><span>精華</span><span class="font-semibold">NT$1,280</span></div>
+          <div class="flex justify-between gap-2"><span>修護霜</span><span class="font-semibold">NT$980</span></div>
         </div>
-
-        <!-- Offer 2: Single Hero Essence 100ml -->
-        <div class="bg-white rounded-[2rem] p-8 sm:p-9 shadow-card border border-stone-200/80 flex flex-col justify-between">
-          <div>
-            <div class="mb-4">
-              <span class="inline-block px-3 py-1 rounded-full bg-champagne text-gold-dark text-xs font-medium mb-3">
-                發光核心單品｜3.3 倍大容量
-              </span>
-              <h3 class="font-editorial text-2xl font-medium text-charcoal">
-                植萃賦活全效精華 100ml
-              </h3>
-              <p class="font-editorial italic text-xs text-muted mt-1">Sérum Éclat Botanique</p>
-            </div>
-
-            <p class="text-sm text-muted leading-relaxed mb-6">
-              100ml 容量，適合想在日常程序中加入精華步驟的人。使用順序與用量請依產品標示。
-            </p>
-
-            <div class="p-4 rounded-2xl bg-ivory border border-stone-200/60 text-xs text-charcoal/80 space-y-1.5 mb-6">
-              <div>✓ 蘊含傳明酸、維生素 C 糖苷、維生素 A 醇</div>
-              <div>✓ 100ml 大容量，依產品標示融入日常保養</div>
-              <div>✓ 使用方式請依產品標示</div>
-            </div>
-          </div>
-
-          <div>
-            <div class="flex items-baseline space-x-3 mb-5">
-              <span class="text-3xl font-editorial font-semibold text-charcoal">NT$1,280</span>
-              <span class="text-sm text-muted line-through">原價 NT$1,580</span>
-            </div>
-
-            <button type="button" onclick="addToCart('essence-100', '植萃賦活全效精華 100ml', 1280, 'Sérum Éclat Botanique 100ml')" class="w-full py-3.5 px-6 rounded-full bg-white hover:bg-champagne text-charcoal border border-charcoal/80 font-medium text-sm tracking-wider transition-all">
-              加入購物車
-            </button>
-          </div>
-        </div>
-
-        <!-- Offer 3: Entry Cleanser 100ml -->
-        <div class="bg-white rounded-[2rem] p-8 sm:p-9 shadow-card border border-stone-200/80 flex flex-col justify-between">
-          <div>
-            <div class="mb-4">
-              <span class="inline-block px-3 py-1 rounded-full bg-sage-light text-sage-dark text-xs font-medium mb-3">
-                七種植物來源成分｜日常潔顏
-              </span>
-              <h3 class="font-editorial text-2xl font-medium text-charcoal">
-                植萃淨透全效潔顏乳 100ml
-              </h3>
-              <p class="font-editorial italic text-xs text-muted mt-1">Douceur Nettoyante Éclat</p>
-            </div>
-
-            <p class="text-sm text-muted leading-relaxed mb-6">
-              以金盞花、洋甘菊、綠茶、金縷梅、尤加利、海椰子與聖潔莓七種植物來源成分，開啟每日潔顏儀式；洗去肌膚表面髒污與多餘油脂，再循序進入後續保養。
-            </p>
-
-            <div class="p-4 rounded-2xl bg-ivory border border-stone-200/60 text-xs text-charcoal/80 space-y-1.5 mb-6">
-              <div>✓ 七種植物來源成分，呈現花植與草本配方故事</div>
-              <div>✓ 日常潔顏，洗去表面髒污與多餘油脂</div>
-              <div>✓ 適合早晚日常潔顏使用</div>
-            </div>
-          </div>
-
-          <div>
-            <div class="flex items-baseline space-x-3 mb-5">
-              <span class="text-3xl font-editorial font-semibold text-charcoal">NT$480</span>
-              <span class="text-sm text-muted line-through">原價 NT$580</span>
-            </div>
-
-            <button type="button" onclick="addToCart('cleanser-100', '植萃淨透全效潔顏乳 100ml', 480, 'Douceur Nettoyante Éclat 100ml')" class="w-full py-3.5 px-6 rounded-full bg-white hover:bg-champagne text-charcoal border border-charcoal/80 font-medium text-sm tracking-wider transition-all">
-              加入購物車
-            </button>
-          </div>
-        </div>
-
       </div>
+
+      <div class="max-w-3xl mx-auto mb-8 p-5 rounded-2xl bg-white border border-stone-200/70">
+        <label class="block text-xs font-medium text-charcoal mb-3">雙件組與三件組皆可選擇修護霜質地：</label>
+        <div class="grid grid-cols-2 gap-2">
+          <button type="button" id="offer-tex-gel" onclick="selectOfferTexture('水感凝霜版（混合/油肌）')" class="py-2.5 px-3 rounded-xl text-xs font-medium border-2 border-sage-dark bg-sage-light/40 text-sage-dark transition-all">水感凝霜版</button>
+          <button type="button" id="offer-tex-cream" onclick="selectOfferTexture('絲絨乳霜版（乾肌/熟齡）')" class="py-2.5 px-3 rounded-xl text-xs font-medium border border-stone-200 bg-white text-muted hover:border-sage/50 transition-all">絲絨乳霜版</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 items-stretch">
+        <article class="bg-white rounded-[2rem] p-7 shadow-card border border-stone-200/80 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-champagne text-gold-dark text-xs font-medium">雙件組｜原價 8 折</span>
+            <h3 class="font-editorial text-xl font-semibold text-charcoal mt-4">潔顏乳＋精華</h3>
+            <p class="text-xs text-muted mt-2">原價 NT$2,160｜現省 NT$432</p>
+          </div>
+          <div class="mt-7">
+            <p class="font-editorial text-3xl font-semibold text-charcoal">NT$1,728</p>
+            <button type="button" onclick="addTwoItemBundle('cleanser-serum')" class="w-full mt-4 py-3 rounded-full bg-white hover:bg-champagne text-charcoal border border-charcoal/70 text-sm font-medium transition-all">加入雙件組</button>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-[2rem] p-7 shadow-card border border-stone-200/80 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-champagne text-gold-dark text-xs font-medium">雙件組｜原價 8 折</span>
+            <h3 class="font-editorial text-xl font-semibold text-charcoal mt-4">潔顏乳＋修護霜</h3>
+            <p class="text-xs text-muted mt-2">原價 NT$1,760｜現省 NT$352</p>
+          </div>
+          <div class="mt-7">
+            <p class="font-editorial text-3xl font-semibold text-charcoal">NT$1,408</p>
+            <button type="button" onclick="addTwoItemBundle('cleanser-cream')" class="w-full mt-4 py-3 rounded-full bg-white hover:bg-champagne text-charcoal border border-charcoal/70 text-sm font-medium transition-all">加入雙件組</button>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-[2rem] p-7 shadow-card border border-stone-200/80 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-champagne text-gold-dark text-xs font-medium">雙件組｜原價 8 折</span>
+            <h3 class="font-editorial text-xl font-semibold text-charcoal mt-4">精華＋修護霜</h3>
+            <p class="text-xs text-muted mt-2">原價 NT$2,760｜現省 NT$552</p>
+          </div>
+          <div class="mt-7">
+            <p class="font-editorial text-3xl font-semibold text-charcoal">NT$2,208</p>
+            <button type="button" onclick="addTwoItemBundle('serum-cream')" class="w-full mt-4 py-3 rounded-full bg-white hover:bg-champagne text-charcoal border border-charcoal/70 text-sm font-medium transition-all">加入雙件組</button>
+          </div>
+        </article>
+
+        <article class="relative bg-white rounded-[2rem] p-7 shadow-soft border-2 border-sage-dark flex flex-col justify-between">
+          <span class="inline-block self-start px-3 py-1 rounded-full bg-sage-dark text-ivory text-xs font-medium">完整三步｜原價 75 折</span>
+          <div>
+            <h3 class="font-editorial text-xl font-semibold text-charcoal mt-4">潔顏乳＋精華＋修護霜</h3>
+            <p class="text-xs text-muted mt-2">原價 NT$3,340｜現省 NT$835</p>
+          </div>
+          <div class="mt-7">
+            <p class="font-editorial text-3xl font-semibold text-sage-dark">NT$2,505</p>
+            <button type="button" onclick="addHeroSetToCart()" class="w-full mt-4 py-3 rounded-full bg-sage-dark hover:bg-sage text-ivory text-sm font-medium transition-all">加入完整三件組</button>
+          </div>
+        </article>
+      </div>
+      <p class="text-xs text-muted text-center mt-6">組合優惠依頁面標示計價；全館單筆實付滿 NT$1,500 享免運。</p>
     </div>
   </section>
 
@@ -961,7 +894,7 @@
       </p>
       <div class="pt-2">
         <button type="button" onclick="addHeroSetToCart()" class="px-9 py-4 rounded-full bg-gold hover:bg-gold-light text-charcoal font-semibold text-base tracking-wider shadow-lg transition-all transform hover:-translate-y-0.5">
-          立即下單｜領取首購免運優惠 NT$2,180
+          立即選購三步組 NT$2,505｜75 折享免運
         </button>
       </div>
     </div>
@@ -1002,8 +935,8 @@
     <div>
       <div class="text-[11px] text-sage-dark font-medium">植萃全效 3 步驟組（免運）</div>
       <div class="flex items-baseline space-x-2">
-        <span class="font-editorial text-lg font-bold text-charcoal">NT$2,180</span>
-        <span class="text-xs text-muted line-through">NT$3,240</span>
+        <span class="font-editorial text-lg font-bold text-charcoal">NT$2,505</span>
+        <span class="text-xs text-muted line-through">NT$3,340</span>
       </div>
     </div>
     <button type="button" onclick="addHeroSetToCart()" class="px-5 py-2.5 rounded-full bg-sage-dark text-ivory text-sm font-medium tracking-wide shadow-sm">
@@ -1139,6 +1072,8 @@
     </div>
   </div>
 
+  <script src="./pricing.js"></script>
+
   <!-- Interactive JavaScript Logic -->
   <script>
     // State Management
@@ -1270,7 +1205,24 @@
 
     function addHeroSetToCart() {
       const id = `hero-set-${selectedStep3Texture.includes('水感') ? 'gel' : 'cream'}`;
-      addToCart(id, '植萃全效 3 步驟組', 2180, `潔顏 100ml + 精華 100ml + ${selectedStep3Texture}`);
+      const price = ECLAT_PRICING.getBundlePrice(['cleanser', 'serum', 'cream']);
+      addToCart(id, '植萃全效 3 步驟組', price, `潔顏 100ml + 精華 100ml + ${selectedStep3Texture}｜原價 NT$3,340・75折`);
+    }
+
+    function addTwoItemBundle(bundleKey) {
+      const bundles = {
+        'cleanser-serum': ['cleanser', 'serum'],
+        'cleanser-cream': ['cleanser', 'cream'],
+        'serum-cream': ['serum', 'cream']
+      };
+      const productIds = bundles[bundleKey];
+      if (!productIds) return;
+      const names = productIds.map(id => ECLAT_PRICING.products[id].name.replace(/ 100ml| 30ml/g, ''));
+      const price = ECLAT_PRICING.getBundlePrice(productIds);
+      const original = ECLAT_PRICING.getOriginalTotal(productIds);
+      const creamNote = productIds.includes('cream') ? ` + ${selectedStep3Texture}` : '';
+      const textureKey = productIds.includes('cream') ? (selectedStep3Texture.includes('水感') ? 'gel' : 'cream') : 'na';
+      addToCart(`duo-${bundleKey}-${textureKey}`, `雙件組｜${names.join('＋')}`, price, `${names.join(' + ')}${creamNote}｜原價 NT$${original.toLocaleString()}・8折`);
     }
 
     function addToCart(id, name, price, subtitle) {
@@ -1339,7 +1291,7 @@
           <div class="text-center py-12 space-y-3">
             <p class="text-sm text-muted">您的購物車目前是空的</p>
             <button type="button" onclick="toggleCart(false); addHeroSetToCart();" class="px-5 py-2.5 rounded-full bg-sage-light text-sage-dark text-xs font-medium hover:bg-sage hover:text-ivory transition-colors">
-              + 一鍵加入主力 3 步驟組 (NT$2,180)
+              + 一鍵加入主力 3 步驟組 (NT$2,505)
             </button>
           </div>
         `;
