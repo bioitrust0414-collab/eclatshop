@@ -16,6 +16,8 @@
   <style>
     html { scroll-padding-top: 5rem; }
     body { background-color: #FAF8F5; }
+    html[lang="ja"] body { font-family: "Noto Sans JP", "Noto Sans TC", sans-serif; }
+    html[lang="en"] body, html[lang="vi"] body, html[lang="fr"] body { font-family: "Noto Sans", "Noto Sans TC", sans-serif; }
     ::selection { background: #E4ECE5; color: #48584A; }
     img { display: block; }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
@@ -23,7 +25,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       theme: {
@@ -61,7 +63,7 @@
 
   <!-- Top Announcement Bar -->
   <div class="bg-sage-dark text-ivory text-xs tracking-wider py-2.5 px-4 text-center">
-    全館滿 NT$1,000 免運｜主打精華 80ml・NT$1,000
+    台灣本島全館滿 NT$1,000 免運｜主打精華 80ml・NT$1,000
   </div>
 
   <!-- Sticky Navigation Header (包含 #nav-cart-badge 修復空值錯誤) -->
@@ -75,7 +77,7 @@
       <!-- Desktop Navigation Links -->
       <nav class="hidden md:flex items-center space-x-8 text-sm text-charcoal/80">
         <a href="#essence" class="hover:text-sage-dark transition-colors">主打精華</a>
-        <a href="#ingredients" class="hover:text-sage-dark transition-colors">潔顏七植萃</a>
+        <a href="#ingredients" class="hover:text-sage-dark transition-colors">植物來源成分</a>
         <a href="#philosophy" class="hover:text-sage-dark transition-colors">品牌光采哲學</a>
         <a href="#routine-guide" class="hover:text-sage-dark transition-colors">使用指南</a>
         <a href="#offers" class="hover:text-sage-dark transition-colors">組合優惠</a>
@@ -92,6 +94,15 @@
           <span id="nav-cart-badge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-sage-dark text-ivory text-[11px] font-semibold">0</span>
         </button>
 
+        <label for="language-select" class="sr-only">切換語言</label>
+        <select id="language-select" aria-label="切換語言" class="max-w-[92px] md:max-w-none rounded-full border border-stone-200 bg-white px-2.5 py-2 text-xs text-charcoal focus:outline-none focus:ring-2 focus:ring-sage-dark">
+          <option value="zh-Hant">繁體中文</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="en">English</option>
+          <option value="ja">日本語</option>
+          <option value="fr">Français</option>
+        </select>
+
         <button type="button" onclick="toggleMobileMenu()" aria-label="開啟選單" class="md:hidden p-2 rounded-xl text-charcoal hover:bg-champagne">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
@@ -103,7 +114,7 @@
     <!-- Mobile Dropdown Menu -->
     <div id="mobile-menu" class="hidden md:hidden bg-ivory border-b border-stone-200 px-4 py-4 space-y-3 text-sm">
       <a href="#essence" onclick="toggleMobileMenu()" class="block py-1.5 text-charcoal hover:text-sage-dark">主打精華</a>
-      <a href="#ingredients" onclick="toggleMobileMenu()" class="block py-1.5 text-charcoal hover:text-sage-dark">潔顏七植萃</a>
+      <a href="#ingredients" onclick="toggleMobileMenu()" class="block py-1.5 text-charcoal hover:text-sage-dark">植物來源成分</a>
       <a href="#philosophy" onclick="toggleMobileMenu()" class="block py-1.5 text-charcoal hover:text-sage-dark">品牌光采哲學</a>
       <a href="#routine-guide" onclick="toggleMobileMenu()" class="block py-1.5 text-charcoal hover:text-sage-dark">使用指南</a>
       <a href="#offers" onclick="toggleMobileMenu()" class="block py-1.5 text-charcoal hover:text-sage-dark">組合優惠方案</a>
@@ -135,7 +146,7 @@
           <span class="text-xs sm:text-sm text-muted">80ml｜約 NT$12.5 / ml</span>
           <span class="font-editorial text-2xl font-semibold text-sage-dark">NT$1,000</span>
         </div>
-        <p class="text-xs text-sage-dark leading-relaxed max-w-xl mx-auto lg:mx-0">全館滿 NT$1,000 免運｜主打精華單瓶即達免運門檻。</p>
+        <p class="text-xs text-sage-dark leading-relaxed max-w-xl mx-auto lg:mx-0">台灣本島全館滿 NT$1,000 免運｜主打精華單瓶即達免運門檻。</p>
         <div class="pt-1 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
           <button type="button" onclick="addToCart('essence-80', '植萃賦活全效精華 80ml', 1000, 'Sérum Éclat Botanique 80ml')" class="w-full sm:w-auto px-8 py-4 rounded-full bg-sage-dark hover:bg-sage text-ivory font-medium text-sm sm:text-base tracking-wider shadow-soft transition-all">
             選購 80ml 精華｜NT$1,000
@@ -478,7 +489,7 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-12">
         <span class="text-xs tracking-[0.25em] text-sage-dark uppercase font-medium">Botanical Notes · Nettoyant</span>
-        <h2 class="font-editorial text-2xl sm:text-4xl font-medium text-charcoal mt-3">七植萃，洗出從容一刻</h2>
+        <h2 class="font-editorial text-2xl sm:text-4xl font-medium text-charcoal mt-3">七種植物來源成分，為日常保養增添從容</h2>
         <p class="text-sm sm:text-base text-muted leading-relaxed mt-4">潔顏乳以七種植物來源成分作為配方故事主軸。花植與草本交織，讓每日清潔回到簡單、從容的步調。</p>
       </div>
       <figure class="mb-7 overflow-hidden rounded-[2rem] border border-stone-200/70 shadow-soft">
@@ -686,13 +697,22 @@
           <button type="button" onclick="toggleFaq(5)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-champagne/30 transition-colors" aria-expanded="false" aria-controls="faq-ans-5">
             <span class="font-medium text-charcoal text-base">Q5：運費如何計算？</span><span id="faq-icon-5" class="text-sage-dark text-xl font-light transition-transform duration-200">+</span>
           </button>
-          <div id="faq-ans-5" class="hidden px-6 pb-5 text-sm sm:text-base text-muted leading-relaxed border-t border-stone-100 pt-4">全館單筆商品小計滿 NT$1,000 免運；未達門檻運費 NT$80。結帳金額以正式銷售通路顯示為準。</div>
+          <div id="faq-ans-5" class="hidden px-6 pb-5 text-sm sm:text-base text-muted leading-relaxed border-t border-stone-100 pt-4">
+            <p>台灣本島單筆商品小計滿 NT$1,000 免運；未達門檻運費 NT$80。海外如可配送，運費由消費者自行負擔；結帳金額以正式銷售通路顯示為準。</p>
+            <p class="mt-2">運費優惠及 NT$80 費率適用於台灣本島；海外配送如可提供，運費由消費者自行負擔，請先確認配送安排。</p>
+          </div>
         </div>
         <div class="bg-white rounded-2xl border border-stone-200/80 overflow-hidden shadow-card">
           <button type="button" onclick="toggleFaq(6)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-champagne/30 transition-colors" aria-expanded="false" aria-controls="faq-ans-6">
             <span class="font-medium text-charcoal text-base">Q6：精華含維生素 A 醇，使用時要留意什麼？</span><span id="faq-icon-6" class="text-sage-dark text-xl font-light transition-transform duration-200">+</span>
           </button>
           <div id="faq-ans-6" class="hidden px-6 pb-5 text-sm sm:text-base text-muted leading-relaxed border-t border-stone-100 pt-4">請依產品標示安排使用方式與頻率；白天外出時，將防曬納入日常保養。若正處於懷孕、備孕或哺乳階段，或對成分有疑問，建議先諮詢醫師或專業人員。</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-stone-200/80 overflow-hidden shadow-card">
+          <button type="button" onclick="toggleFaq(7)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-champagne/30 transition-colors" aria-expanded="false" aria-controls="faq-ans-7">
+            <span class="font-medium text-charcoal text-base">Q7：產品與廣告資訊適用哪些法規？</span><span id="faq-icon-7" class="text-sage-dark text-xl font-light transition-transform duration-200">+</span>
+          </button>
+          <div id="faq-ans-7" class="hidden px-6 pb-5 text-sm sm:text-base text-muted leading-relaxed border-t border-stone-100 pt-4">本頁產品資訊與宣稱依台灣相關法規呈現；海外消費者請自行確認並遵守所在地法規及產品適用規定。</div>
         </div>
       </div>
     </div>
@@ -723,8 +743,10 @@
       <div>
         <div class="text-ivory font-medium mb-3">顧客服務與購物須知</div>
         <ul class="space-y-2 text-stone-400">
-          <li>• 全館單筆商品小計滿 NT$1,000 免運（未滿運費 NT$80）</li>
+          <li>• 台灣本島單筆商品小計滿 NT$1,000 免運（未滿運費 NT$80）；海外如可配送，運費由消費者自行負擔</li>
           <li>• 化粧品產品登錄屬登錄制，並非主管機關對產品功效的核准。產品登錄及業者資訊請以實際產品外包裝標示為準。</li>
+          <li>• 配送與免運優惠僅適用於台灣本島；海外地區若提供配送，運費由消費者自行負擔，實際配送安排請先洽詢。</li>
+          <li>• 產品資訊與宣稱依台灣相關法規呈現。海外消費者請自行確認所在地法規及產品適用規定。</li>
           <li>• 客服服務時間：週一至週五 09:30 – 18:00</li>
         </ul>
       </div>
@@ -770,7 +792,7 @@
     <div class="px-6 py-5 bg-white border-b border-stone-200 flex items-center justify-between">
       <div>
         <h3 class="font-editorial text-xl font-medium text-charcoal">您的購物清單</h3>
-        <p id="free-shipping-text" class="text-xs text-sage-dark mt-0.5">再差 NT$1,000 即享免運優惠</p>
+        <p id="free-shipping-text" class="text-xs text-sage-dark mt-0.5">台灣本島再差 NT$1,000 即享免運優惠</p>
       </div>
       <button type="button" onclick="toggleCart(false)" aria-label="關閉購物車" class="p-2 rounded-full hover:bg-champagne text-muted hover:text-charcoal">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
@@ -799,7 +821,7 @@
           <span id="cart-subtotal">NT$0</span>
         </div>
         <div class="flex justify-between text-muted">
-          <span>運費（滿 NT$1,000 免運；未滿 NT$80）</span>
+          <span>運費（台灣本島滿 NT$1,000 免運；未滿 NT$80）</span>
           <span id="cart-shipping">NT$80</span>
         </div>
         <div class="flex justify-between text-base font-semibold text-charcoal pt-2 border-t border-stone-100">
@@ -1096,5 +1118,6 @@
       renderCart();
     });
   </script>
+  <script src="./i18n.js"></script>
 </body>
 </html>
