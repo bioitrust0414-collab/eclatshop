@@ -19,7 +19,7 @@ test('三件組按更新後原價合計七五折計算', () => {
   assert.equal(pricing.getBundlePrice(['cleanser', 'serum', 'cream']), 2070);
 });
 
-test('全館商品小計滿 NT$1,000 免運，未達門檻收 NT$80', () => {
+test('台灣本島商品小計滿 NT$1,000 免運，未達門檻收 NT$80', () => {
   assert.equal(pricing.freeShippingThreshold, 1000);
   assert.equal(pricing.getShippingCost(999), 80);
   assert.equal(pricing.getShippingCost(1000), 0);

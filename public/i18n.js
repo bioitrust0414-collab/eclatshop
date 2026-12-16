@@ -20,7 +20,7 @@
     fr: ['« ', ' » ajouté au panier']
   };
   const metaDescriptions = {
-    'zh-Hant': 'ÉCLAT 艾克拉植萃賦活全效精華 80ml，NT$1,000。結合傳明酸、維生素 C 糖苷、維生素 A 醇與膠原蛋白，為日常帶來亮白提亮、保濕潤澤與細緻膚感；全館滿 NT$1,000 免運。',
+    'zh-Hant': 'ÉCLAT 艾克拉植萃賦活全效精華 80ml，NT$1,000。結合傳明酸、維生素 C 糖苷、維生素 A 醇與膠原蛋白，為日常帶來亮白提亮、保濕潤澤與細緻膚感；台灣本島滿 NT$1,000 免運。',
     en: 'ÉCLAT Botanical Revitalizing Serum, 80ml, NT$1,000. Featuring tranexamic acid, vitamin C glucoside, retinol and collagen for a daily routine focused on radiance, hydration and a refined skin feel. Free shipping applies to Taiwan main-island orders of NT$1,000 or more.',
     vi: 'Tinh chất dưỡng da thực vật ÉCLAT 80ml, NT$1.000. Kết hợp tranexamic acid, dẫn xuất vitamin C, retinol và collagen, hướng đến vẻ rạng rỡ, ẩm mượt và cảm giác da mịn màng. Ưu đãi miễn phí vận chuyển áp dụng cho đơn hàng từ NT$1.000 tại đảo chính Đài Loan.',
     ja: 'ÉCLAT 植物由来美容液 80ml、NT$1,000。トラネキサム酸、ビタミンC誘導体、レチノール、コラーゲンを配合し、明るい印象、うるおい、なめらかな肌触りを目指す日常ケアに。台湾本島では NT$1,000 以上のご注文で送料無料。',
@@ -128,6 +128,7 @@
     const selector = document.getElementById('language-select');
     if (selector && selector.value !== locale) selector.value = locale;
     try { localStorage.setItem('eclat-language', locale); } catch (_) { /* Storage may be disabled. */ }
+    window.dispatchEvent(new CustomEvent('eclat:localechange', { detail: { locale } }));
   }
 
   async function loadLocale(locale) {
